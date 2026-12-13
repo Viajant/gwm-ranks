@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-12T21:07:14-03:00" players="40">
-  <player rank="1" nick="MILK" level="10" platform="mobile" kills="466" deaths="318" headshots="184" matches="22"/>
+<ranks updated="2026-12-12T21:57:14-03:00" players="41">
+  <player rank="1" nick="MILK" level="10" platform="mobile" kills="515" deaths="359" headshots="198" matches="23"/>
   <player rank="2" nick="LENDA" level="11" platform="mobile" kills="440" deaths="257" headshots="192" matches="25"/>
-  <player rank="3" nick="NOS_DIESEL" level="9" platform="mobile" kills="293" deaths="208" headshots="89" matches="30"/>
+  <player rank="3" nick="XxmortinhoxX" level="9" platform="mobile" kills="350" deaths="255" headshots="115" matches="32"/>
   <player rank="4" nick="LaMorte" level="8" platform="pc" kills="196" deaths="149" headshots="92" matches="12"/>
-  <player rank="5" nick="MATOUVIROUVIADO" level="6" platform="pc" kills="163" deaths="191" headshots="61" matches="11"/>
-  <player rank="6" nick="LD_NINJA" level="7" platform="mobile" kills="153" deaths="212" headshots="68" matches="21"/>
-  <player rank="7" nick="RAGNAR" level="7" platform="pc" kills="150" deaths="125" headshots="58" matches="10"/>
-  <player rank="8" nick="OUSADO" level="8" platform="mobile" kills="134" deaths="142" headshots="62" matches="18"/>
+  <player rank="5" nick="OUSADO" level="8" platform="mobile" kills="180" deaths="178" headshots="76" matches="20"/>
+  <player rank="6" nick="MATOUVIROUVIADO" level="6" platform="pc" kills="164" deaths="203" headshots="62" matches="12"/>
+  <player rank="7" nick="LD_NINJA" level="7" platform="mobile" kills="153" deaths="212" headshots="68" matches="21"/>
+  <player rank="8" nick="RAGNAR" level="7" platform="pc" kills="150" deaths="125" headshots="58" matches="10"/>
   <player rank="9" nick="ViniciusBR" level="7" platform="pc" kills="133" deaths="93" headshots="62" matches="3"/>
   <player rank="10" nick="Matheus" level="7" platform="mobile" kills="110" deaths="194" headshots="37" matches="15"/>
   <player rank="11" nick="OV3R_LORD" level="6" platform="pc" kills="86" deaths="63" headshots="34" matches="7"/>
   <player rank="12" nick="LULA" level="6" platform="mobile" kills="72" deaths="126" headshots="22" matches="8"/>
   <player rank="13" nick="Buck" level="5" platform="mobile" kills="51" deaths="50" headshots="26" matches="4"/>
   <player rank="14" nick="PeterX" level="5" platform="pc" kills="48" deaths="40" headshots="16" matches="7"/>
-  <player rank="15" nick="__Y_A_K_U_Z_A___" level="4" platform="mobile" kills="38" deaths="56" headshots="17" matches="7"/>
-  <player rank="16" nick="HighOne" level="4" platform="mobile" kills="35" deaths="31" headshots="17" matches="3"/>
-  <player rank="17" nick="Number1" level="5" platform="mobile" kills="33" deaths="75" headshots="9" matches="5"/>
+  <player rank="15" nick="Number1" level="5" platform="mobile" kills="39" deaths="88" headshots="10" matches="6"/>
+  <player rank="16" nick="__Y_A_K_U_Z_A___" level="4" platform="mobile" kills="38" deaths="56" headshots="17" matches="7"/>
+  <player rank="17" nick="HighOne" level="4" platform="mobile" kills="35" deaths="31" headshots="17" matches="3"/>
   <player rank="18" nick="Mozao_play333" level="4" platform="mobile" kills="30" deaths="53" headshots="10" matches="3"/>
   <player rank="19" nick="RUANGAMER" level="4" platform="mobile" kills="23" deaths="50" headshots="4" matches="7"/>
   <player rank="20" nick="DANGER" level="4" platform="mobile" kills="22" deaths="30" headshots="7" matches="4"/>
   <player rank="21" nick="Mad_maxX" level="3" platform="mobile" kills="18" deaths="25" headshots="7" matches="4"/>
   <player rank="22" nick="Souzaa4" level="3" platform="mobile" kills="15" deaths="21" headshots="5" matches="4"/>
-  <player rank="23" nick="SAGAZ" level="3" platform="mobile" kills="13" deaths="14" headshots="3" matches="7"/>
+  <player rank="23" nick="SAGAZ" level="3" platform="mobile" kills="13" deaths="15" headshots="3" matches="8"/>
   <player rank="24" nick="TheKOG" level="3" platform="pc" kills="12" deaths="6" headshots="5" matches="1"/>
   <player rank="25" nick="linop" level="3" platform="pc" kills="11" deaths="38" headshots="6" matches="5"/>
   <player rank="26" nick="Lulinha" level="2" platform="pc" kills="10" deaths="30" headshots="4" matches="3"/>
   <player rank="27" nick="Viajants" level="3" platform="pc" kills="9" deaths="14" headshots="3" matches="2"/>
   <player rank="28" nick="MIRELLAks" level="3" platform="pc" kills="8" deaths="28" headshots="4" matches="1"/>
   <player rank="29" nick="GAYNARDO" level="2" platform="mobile" kills="3" deaths="5" headshots="1" matches="1"/>
-  <player rank="30" nick="TopGEO2" level="1" platform="mobile" kills="1" deaths="1" headshots="0" matches="1"/>
-  <player rank="31" nick="FOX" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="1"/>
-  <player rank="32" nick="Klaus7" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="30" nick="Klaus7" level="2" platform="mobile" kills="1" deaths="6" headshots="0" matches="1"/>
+  <player rank="31" nick="TopGEO2" level="1" platform="mobile" kills="1" deaths="1" headshots="0" matches="1"/>
+  <player rank="32" nick="FOX" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="1"/>
   <player rank="33" nick="viuva" level="2" platform="unknown" kills="0" deaths="5" headshots="0" matches="1"/>
   <player rank="34" nick="MatadorBR" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="1"/>
   <player rank="35" nick="lucasxit0011" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
@@ -40,4 +40,5 @@
   <player rank="38" nick="Lxlean" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="39" nick="EL_TRI-PE" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="40" nick="Tenebroso" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="41" nick="LulinhaKill" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
