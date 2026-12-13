@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-13T03:47:14-03:00" players="45">
+<ranks updated="2026-12-13T04:12:14-03:00" players="45">
   <player rank="1" nick="MILK" level="11" platform="mobile" kills="630" deaths="436" headshots="249" matches="33"/>
   <player rank="2" nick="LENDA" level="11" platform="mobile" kills="570" deaths="327" headshots="253" matches="33"/>
   <player rank="3" nick="XxmortinhoxX" level="11" platform="mobile" kills="485" deaths="340" headshots="161" matches="46"/>
@@ -20,7 +20,7 @@
   <player rank="18" nick="HighOne" level="4" platform="mobile" kills="35" deaths="31" headshots="17" matches="3"/>
   <player rank="19" nick="Mozao_play333" level="4" platform="mobile" kills="30" deaths="53" headshots="10" matches="3"/>
   <player rank="20" nick="RUANGAMER" level="4" platform="mobile" kills="23" deaths="50" headshots="4" matches="7"/>
-  <player rank="21" nick="DANGER" level="4" platform="mobile" kills="22" deaths="30" headshots="7" matches="4"/>
+  <player rank="21" nick="DANGER" level="5" platform="mobile" kills="22" deaths="30" headshots="7" matches="4"/>
   <player rank="22" nick="Klaus7" level="4" platform="mobile" kills="20" deaths="29" headshots="12" matches="6"/>
   <player rank="23" nick="Souzaa4" level="3" platform="mobile" kills="15" deaths="21" headshots="5" matches="4"/>
   <player rank="24" nick="SAGAZ" level="3" platform="mobile" kills="13" deaths="15" headshots="3" matches="8"/>
