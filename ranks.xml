@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-14T11:27:14-03:00" players="115">
-  <player rank="1" nick="LENDA" level="15" platform="mobile" kills="1027" deaths="583" headshots="464" matches="53"/>
+<ranks updated="2026-12-14T11:52:14-03:00" players="115">
+  <player rank="1" nick="LENDA" level="15" platform="mobile" kills="1067" deaths="603" headshots="484" matches="55"/>
   <player rank="2" nick="MILK" level="14" platform="mobile" kills="962" deaths="637" headshots="323" matches="58"/>
   <player rank="3" nick="TIO_FUZZY" level="14" platform="mobile" kills="898" deaths="607" headshots="304" matches="81"/>
   <player rank="4" nick="OUSADO" level="14" platform="mobile" kills="702" deaths="553" headshots="318" matches="56"/>
@@ -8,16 +8,16 @@
   <player rank="6" nick="LD_NINJA" level="12" platform="mobile" kills="496" deaths="553" headshots="194" matches="55"/>
   <player rank="7" nick="RAGNAR" level="12" platform="pc" kills="477" deaths="261" headshots="223" matches="29"/>
   <player rank="8" nick="HighOne" level="12" platform="mobile" kills="464" deaths="295" headshots="186" matches="23"/>
-  <player rank="9" nick="RUANGAMER" level="11" platform="mobile" kills="395" deaths="592" headshots="164" matches="42"/>
+  <player rank="9" nick="RUANGAMER" level="12" platform="mobile" kills="422" deaths="634" headshots="171" matches="45"/>
   <player rank="10" nick="Buck" level="11" platform="mobile" kills="364" deaths="340" headshots="156" matches="22"/>
   <player rank="11" nick="BL4CKBL4ZE" level="10" platform="mobile" kills="358" deaths="346" headshots="123" matches="34"/>
-  <player rank="12" nick="CABRAL" level="10" platform="mobile" kills="320" deaths="429" headshots="142" matches="40"/>
-  <player rank="13" nick="__Y_A_K_U_Z_A___" level="9" platform="mobile" kills="227" deaths="325" headshots="94" matches="32"/>
+  <player rank="12" nick="CABRAL" level="10" platform="mobile" kills="338" deaths="448" headshots="144" matches="42"/>
+  <player rank="13" nick="__Y_A_K_U_Z_A___" level="9" platform="mobile" kills="238" deaths="338" headshots="99" matches="34"/>
   <player rank="14" nick="LULA" level="9" platform="mobile" kills="205" deaths="326" headshots="72" matches="28"/>
   <player rank="15" nick="Souzaa4" level="8" platform="mobile" kills="200" deaths="195" headshots="111" matches="18"/>
   <player rank="16" nick="Mad_maxX" level="9" platform="mobile" kills="199" deaths="296" headshots="92" matches="39"/>
   <player rank="17" nick="LaMorte" level="8" platform="pc" kills="196" deaths="149" headshots="92" matches="12"/>
-  <player rank="18" nick="DANGER" level="8" platform="mobile" kills="176" deaths="268" headshots="63" matches="21"/>
+  <player rank="18" nick="DANGER" level="8" platform="mobile" kills="189" deaths="282" headshots="69" matches="23"/>
   <player rank="19" nick="MATOUVIROUVIADO" level="6" platform="pc" kills="164" deaths="203" headshots="62" matches="12"/>
   <player rank="20" nick="ViniciusBR" level="7" platform="pc" kills="133" deaths="93" headshots="62" matches="4"/>
   <player rank="21" nick="OV3R_LORD" level="7" platform="pc" kills="101" deaths="90" headshots="38" matches="11"/>
@@ -38,7 +38,7 @@
   <player rank="36" nick="zzPiNGUiMzz" level="3" platform="mobile" kills="5" deaths="23" headshots="1" matches="4"/>
   <player rank="37" nick="LABUDAK" level="3" platform="mobile" kills="5" deaths="23" headshots="2" matches="2"/>
   <player rank="38" nick="wxmah" level="2" platform="mobile" kills="5" deaths="8" headshots="0" matches="1"/>
-  <player rank="39" nick="Lm10" level="3" platform="mobile" kills="4" deaths="50" headshots="1" matches="5"/>
+  <player rank="39" nick="Lm10" level="3" platform="mobile" kills="4" deaths="51" headshots="1" matches="6"/>
   <player rank="40" nick="luluzinha" level="1" platform="mobile" kills="4" deaths="6" headshots="1" matches="2"/>
   <player rank="41" nick="GAYNARDO" level="2" platform="mobile" kills="3" deaths="5" headshots="1" matches="1"/>
   <player rank="42" nick="GOODLIKE" level="2" platform="pc" kills="3" deaths="10" headshots="1" matches="2"/>
