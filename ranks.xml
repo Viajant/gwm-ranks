@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-14T15:37:14-03:00" players="116">
+<ranks updated="2026-12-14T16:27:14-03:00" players="117">
   <player rank="1" nick="LENDA" level="16" platform="mobile" kills="1262" deaths="688" headshots="596" matches="64"/>
   <player rank="2" nick="MILK" level="14" platform="mobile" kills="962" deaths="637" headshots="323" matches="58"/>
   <player rank="3" nick="TIO_FUZZY" level="14" platform="mobile" kills="898" deaths="607" headshots="304" matches="81"/>
   <player rank="4" nick="OUSADO" level="14" platform="mobile" kills="702" deaths="553" headshots="318" matches="56"/>
-  <player rank="5" nick="Matheus" level="12" platform="mobile" kills="590" deaths="979" headshots="220" matches="74"/>
+  <player rank="5" nick="Matheus" level="13" platform="mobile" kills="590" deaths="979" headshots="220" matches="75"/>
   <player rank="6" nick="LD_NINJA" level="12" platform="mobile" kills="496" deaths="553" headshots="194" matches="55"/>
   <player rank="7" nick="RUANGAMER" level="12" platform="mobile" kills="483" deaths="721" headshots="199" matches="54"/>
   <player rank="8" nick="RAGNAR" level="12" platform="pc" kills="477" deaths="261" headshots="223" matches="29"/>
   <player rank="9" nick="HighOne" level="12" platform="mobile" kills="464" deaths="295" headshots="186" matches="23"/>
-  <player rank="10" nick="CABRAL" level="11" platform="mobile" kills="413" deaths="528" headshots="182" matches="48"/>
+  <player rank="10" nick="CABRAL" level="11" platform="mobile" kills="421" deaths="536" headshots="186" matches="49"/>
   <player rank="11" nick="Buck" level="11" platform="mobile" kills="364" deaths="340" headshots="156" matches="22"/>
   <player rank="12" nick="BL4CKBL4ZE" level="10" platform="mobile" kills="358" deaths="346" headshots="123" matches="34"/>
-  <player rank="13" nick="Souzaa4" level="10" platform="mobile" kills="324" deaths="304" headshots="183" matches="27"/>
+  <player rank="13" nick="Souzaa4" level="10" platform="mobile" kills="332" deaths="312" headshots="189" matches="28"/>
   <player rank="14" nick="__Y_A_K_U_Z_A___" level="10" platform="mobile" kills="280" deaths="366" headshots="116" matches="39"/>
   <player rank="15" nick="Mad_maxX" level="10" platform="mobile" kills="264" deaths="364" headshots="118" matches="49"/>
   <player rank="16" nick="LULA" level="9" platform="mobile" kills="250" deaths="387" headshots="98" matches="31"/>
@@ -116,4 +116,5 @@
   <player rank="114" nick="CARECA" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="1"/>
   <player rank="115" nick="fuiroslpkl" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="116" nick="weslei" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="1"/>
+  <player rank="117" nick="UMDOIS" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
