@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-15T18:19:47-03:00" players="127">
+<ranks updated="2026-12-15T18:44:47-03:00" players="127">
   <player rank="1" nick="LENDA" level="17" platform="mobile" kills="1609" deaths="886" headshots="761" matches="82"/>
   <player rank="2" nick="FuZzYbRuXo0cUlTo" level="17" platform="mobile" kills="1337" deaths="923" headshots="456" matches="114"/>
   <player rank="3" nick="MILK" level="16" platform="mobile" kills="1223" deaths="841" headshots="366" matches="80"/>
@@ -31,7 +31,7 @@
   <player rank="29" nick="DOM" level="4" platform="pc" kills="29" deaths="26" headshots="11" matches="2"/>
   <player rank="30" nick="Wenk" level="4" platform="pc" kills="25" deaths="35" headshots="12" matches="3"/>
   <player rank="31" nick="minilouco" level="4" platform="mobile" kills="24" deaths="54" headshots="6" matches="3"/>
-  <player rank="32" nick="RatasDeMal" level="3" platform="pc" kills="19" deaths="37" headshots="6" matches="2"/>
+  <player rank="32" nick="RatasDeMal" level="4" platform="pc" kills="19" deaths="37" headshots="6" matches="2"/>
   <player rank="33" nick="BarbasCol" level="4" platform="mobile" kills="18" deaths="82" headshots="8" matches="8"/>
   <player rank="34" nick="UMDOIS" level="3" platform="mobile" kills="17" deaths="57" headshots="5" matches="4"/>
   <player rank="35" nick="gdff" level="1" platform="pc" kills="13" deaths="17" headshots="5" matches="2"/>
