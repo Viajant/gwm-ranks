@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-16T13:29:47-03:00" players="137">
+<ranks updated="2026-12-16T13:54:47-03:00" players="138">
   <player rank="1" nick="LENDA" level="19" platform="mobile" kills="2216" deaths="1210" headshots="1047" matches="111"/>
   <player rank="2" nick="FuZzYbRuXo0cUlTo" level="18" platform="mobile" kills="1590" deaths="1079" headshots="565" matches="131"/>
   <player rank="3" nick="MILK" level="16" platform="mobile" kills="1367" deaths="934" headshots="391" matches="89"/>
@@ -137,4 +137,5 @@
   <player rank="135" nick="ReXpecT" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="136" nick="CAPTAIN" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="137" nick="Tekazin" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="138" nick="FARRAEL" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
