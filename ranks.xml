@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-16T16:49:47-03:00" players="141">
+<ranks updated="2026-12-16T17:14:47-03:00" players="141">
   <player rank="1" nick="LENDA" level="19" platform="mobile" kills="2279" deaths="1246" headshots="1074" matches="117"/>
-  <player rank="2" nick="FuZzYbRuXo0cUlTo" level="18" platform="mobile" kills="1671" deaths="1137" headshots="593" matches="138"/>
+  <player rank="2" nick="FuZzYbRuXo0cUlTo" level="18" platform="mobile" kills="1702" deaths="1150" headshots="607" matches="140"/>
   <player rank="3" nick="MILK" level="16" platform="mobile" kills="1367" deaths="934" headshots="391" matches="89"/>
   <player rank="4" nick="OUSADO" level="16" platform="mobile" kills="975" deaths="734" headshots="431" matches="80"/>
   <player rank="5" nick="Souzaa4" level="14" platform="mobile" kills="917" deaths="687" headshots="461" matches="61"/>
   <player rank="6" nick="RAGNAR" level="16" platform="pc" kills="910" deaths="466" headshots="422" matches="48"/>
   <player rank="7" nick="Matheus" level="15" platform="mobile" kills="892" deaths="1537" headshots="335" matches="116"/>
   <player rank="8" nick="RUANGAMER" level="16" platform="mobile" kills="867" deaths="1179" headshots="322" matches="91"/>
-  <player rank="9" nick="Winchester" level="15" platform="mobile" kills="786" deaths="953" headshots="343" matches="94"/>
-  <player rank="10" nick="LD_NINJA" level="14" platform="mobile" kills="670" deaths="746" headshots="263" matches="74"/>
+  <player rank="9" nick="Winchester" level="15" platform="mobile" kills="798" deaths="960" headshots="349" matches="96"/>
+  <player rank="10" nick="LD_NINJA" level="14" platform="mobile" kills="694" deaths="763" headshots="266" matches="76"/>
   <player rank="11" nick="DANGER" level="13" platform="mobile" kills="631" deaths="834" headshots="246" matches="60"/>
   <player rank="12" nick="Y__A__K__U__Z__A" level="14" platform="mobile" kills="584" deaths="742" headshots="222" matches="69"/>
   <player rank="13" nick="HighOne" level="13" platform="mobile" kills="572" deaths="363" headshots="234" matches="29"/>
@@ -17,8 +17,8 @@
   <player rank="15" nick="Buck" level="13" platform="mobile" kills="511" deaths="477" headshots="206" matches="36"/>
   <player rank="16" nick="Mad_maxX" level="13" platform="mobile" kills="473" deaths="598" headshots="205" matches="72"/>
   <player rank="17" nick="LULA" level="12" platform="mobile" kills="396" deaths="627" headshots="155" matches="53"/>
-  <player rank="18" nick="Apollo" level="9" platform="pc" kills="366" deaths="295" headshots="169" matches="23"/>
-  <player rank="19" nick="Sapo_Rico" level="10" platform="pc" kills="246" deaths="296" headshots="90" matches="26"/>
+  <player rank="18" nick="Apollo" level="10" platform="pc" kills="382" deaths="311" headshots="177" matches="25"/>
+  <player rank="19" nick="Sapo_Rico" level="11" platform="pc" kills="258" deaths="320" headshots="94" matches="28"/>
   <player rank="20" nick="OV3R_LORD" level="10" platform="pc" kills="233" deaths="228" headshots="93" matches="22"/>
   <player rank="21" nick="LaMorte" level="8" platform="pc" kills="206" deaths="161" headshots="98" matches="14"/>
   <player rank="22" nick="MATOUVIROUVIADO" level="6" platform="pc" kills="164" deaths="203" headshots="62" matches="12"/>
@@ -26,10 +26,10 @@
   <player rank="24" nick="Klaus7" level="8" platform="mobile" kills="119" deaths="72" headshots="55" matches="13"/>
   <player rank="25" nick="Melissa" level="6" platform="mobile" kills="95" deaths="192" headshots="31" matches="17"/>
   <player rank="26" nick="Mozao_play333" level="7" platform="mobile" kills="94" deaths="218" headshots="28" matches="12"/>
-  <player rank="27" nick="RatasDeMal" level="5" platform="pc" kills="63" deaths="144" headshots="17" matches="7"/>
-  <player rank="28" nick="BjornIronside" level="5" platform="mobile" kills="59" deaths="94" headshots="19" matches="8"/>
-  <player rank="29" nick="luluzinha" level="5" platform="mobile" kills="53" deaths="148" headshots="16" matches="13"/>
-  <player rank="30" nick="_BrunoT_" level="5" platform="mobile" kills="53" deaths="116" headshots="23" matches="6"/>
+  <player rank="27" nick="BjornIronside" level="5" platform="mobile" kills="65" deaths="107" headshots="20" matches="9"/>
+  <player rank="28" nick="RatasDeMal" level="5" platform="pc" kills="63" deaths="144" headshots="17" matches="7"/>
+  <player rank="29" nick="_BrunoT_" level="5" platform="mobile" kills="55" deaths="129" headshots="24" matches="7"/>
+  <player rank="30" nick="luluzinha" level="5" platform="mobile" kills="53" deaths="148" headshots="16" matches="13"/>
   <player rank="31" nick="PeterX" level="5" platform="pc" kills="48" deaths="40" headshots="16" matches="7"/>
   <player rank="32" nick="Tilelen" level="5" platform="pc" kills="40" deaths="28" headshots="11" matches="4"/>
   <player rank="33" nick="minilouco" level="4" platform="mobile" kills="32" deaths="74" headshots="9" matches="6"/>
@@ -37,8 +37,8 @@
   <player rank="35" nick="Wenk" level="4" platform="pc" kills="25" deaths="35" headshots="12" matches="3"/>
   <player rank="36" nick="BarbasCol" level="4" platform="mobile" kills="18" deaths="82" headshots="8" matches="8"/>
   <player rank="37" nick="UMDOIS" level="3" platform="mobile" kills="17" deaths="57" headshots="5" matches="4"/>
-  <player rank="38" nick="elbendito" level="4" platform="mobile" kills="13" deaths="98" headshots="5" matches="5"/>
-  <player rank="39" nick="gdff" level="1" platform="pc" kills="13" deaths="17" headshots="5" matches="2"/>
+  <player rank="38" nick="gdff" level="1" platform="pc" kills="14" deaths="18" headshots="5" matches="3"/>
+  <player rank="39" nick="elbendito" level="4" platform="mobile" kills="13" deaths="98" headshots="5" matches="5"/>
   <player rank="40" nick="viuva" level="4" platform="mobile" kills="12" deaths="29" headshots="4" matches="7"/>
   <player rank="41" nick="TheKOG" level="3" platform="pc" kills="12" deaths="6" headshots="5" matches="1"/>
   <player rank="42" nick="linop" level="3" platform="pc" kills="11" deaths="38" headshots="6" matches="5"/>
