@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-16T19:19:47-03:00" players="141">
-  <player rank="1" nick="LENDA" level="20" platform="mobile" kills="2301" deaths="1258" headshots="1086" matches="120"/>
-  <player rank="2" nick="FuZzYbRuXo0cUlTo" level="18" platform="mobile" kills="1718" deaths="1155" headshots="612" matches="143"/>
+<ranks updated="2026-12-16T19:43:36-03:00" players="141">
+  <player rank="1" nick="LENDA" level="20" platform="mobile" kills="2304" deaths="1258" headshots="1086" matches="121"/>
+  <player rank="2" nick="FuZzYbRuXo0cUlTo" level="19" platform="mobile" kills="1733" deaths="1156" headshots="616" matches="145"/>
   <player rank="3" nick="MILK" level="16" platform="mobile" kills="1367" deaths="934" headshots="391" matches="89"/>
   <player rank="4" nick="OUSADO" level="16" platform="mobile" kills="975" deaths="734" headshots="431" matches="80"/>
   <player rank="5" nick="Souzaa4" level="14" platform="mobile" kills="917" deaths="687" headshots="461" matches="61"/>
@@ -18,7 +18,7 @@
   <player rank="16" nick="Mad_maxX" level="13" platform="mobile" kills="473" deaths="598" headshots="205" matches="72"/>
   <player rank="17" nick="LULA" level="12" platform="mobile" kills="400" deaths="634" headshots="156" matches="54"/>
   <player rank="18" nick="Apollo" level="10" platform="pc" kills="384" deaths="316" headshots="179" matches="26"/>
-  <player rank="19" nick="Sapo_Rico" level="11" platform="pc" kills="276" deaths="345" headshots="98" matches="30"/>
+  <player rank="19" nick="Sapo_Rico" level="11" platform="pc" kills="277" deaths="354" headshots="98" matches="31"/>
   <player rank="20" nick="OV3R_LORD" level="10" platform="pc" kills="233" deaths="228" headshots="93" matches="22"/>
   <player rank="21" nick="LaMorte" level="8" platform="pc" kills="206" deaths="161" headshots="98" matches="14"/>
   <player rank="22" nick="MATOUVIROUVIADO" level="6" platform="pc" kills="164" deaths="203" headshots="62" matches="12"/>
@@ -29,7 +29,7 @@
   <player rank="27" nick="BjornIronside" level="6" platform="mobile" kills="65" deaths="107" headshots="20" matches="9"/>
   <player rank="28" nick="RatasDeMal" level="5" platform="pc" kills="63" deaths="144" headshots="17" matches="7"/>
   <player rank="29" nick="_BrunoT_" level="5" platform="mobile" kills="55" deaths="129" headshots="24" matches="7"/>
-  <player rank="30" nick="luluzinha" level="5" platform="mobile" kills="53" deaths="148" headshots="16" matches="13"/>
+  <player rank="30" nick="luluzinha" level="5" platform="mobile" kills="53" deaths="157" headshots="16" matches="14"/>
   <player rank="31" nick="PeterX" level="5" platform="pc" kills="48" deaths="40" headshots="16" matches="7"/>
   <player rank="32" nick="Tilelen" level="5" platform="pc" kills="40" deaths="28" headshots="11" matches="4"/>
   <player rank="33" nick="minilouco" level="4" platform="mobile" kills="32" deaths="74" headshots="9" matches="6"/>
