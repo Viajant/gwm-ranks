@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-17T19:53:36-03:00" players="153">
+<ranks updated="2026-12-17T20:18:36-03:00" players="153">
   <player rank="1" nick="LENDA" level="21" platform="mobile" kills="2769" deaths="1558" headshots="1336" matches="149"/>
-  <player rank="2" nick="FuzZyBrUxO0CuLtO" level="20" platform="mobile" kills="2309" deaths="1475" headshots="860" matches="179"/>
+  <player rank="2" nick="FuzZyBrUxO0CuLtO" level="20" platform="mobile" kills="2341" deaths="1486" headshots="873" matches="181"/>
   <player rank="3" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="4" nick="RUANGAMER" level="17" platform="mobile" kills="1188" deaths="1568" headshots="462" matches="120"/>
   <player rank="5" nick="OUSADO" level="17" platform="mobile" kills="1182" deaths="877" headshots="541" matches="99"/>
-  <player rank="6" nick="Matheus" level="17" platform="mobile" kills="1117" deaths="1984" headshots="439" matches="147"/>
+  <player rank="6" nick="Matheus" level="17" platform="mobile" kills="1119" deaths="1997" headshots="439" matches="149"/>
   <player rank="7" nick="Da_Glock_FP" level="17" platform="mobile" kills="1063" deaths="1236" headshots="474" matches="113"/>
   <player rank="8" nick="RAGNAR" level="17" platform="pc" kills="1057" deaths="515" headshots="484" matches="56"/>
   <player rank="9" nick="Souzaa4" level="14" platform="mobile" kills="917" deaths="687" headshots="461" matches="61"/>
   <player rank="10" nick="LD_NINJA" level="15" platform="mobile" kills="833" deaths="852" headshots="313" matches="89"/>
-  <player rank="11" nick="Sapo_Rico" level="15" platform="pc" kills="768" deaths="849" headshots="290" matches="65"/>
+  <player rank="11" nick="Sapo_Rico" level="15" platform="pc" kills="776" deaths="865" headshots="293" matches="67"/>
   <player rank="12" nick="HighOne" level="14" platform="mobile" kills="752" deaths="499" headshots="305" matches="36"/>
   <player rank="13" nick="DANGER" level="14" platform="mobile" kills="743" deaths="985" headshots="293" matches="67"/>
   <player rank="14" nick="Buck" level="15" platform="mobile" kills="719" deaths="680" headshots="300" matches="53"/>
   <player rank="15" nick="BL4CKBL4ZE" level="15" platform="mobile" kills="718" deaths="603" headshots="255" matches="71"/>
   <player rank="16" nick="Y__A__K__U__Z__A" level="15" platform="mobile" kills="702" deaths="874" headshots="265" matches="78"/>
-  <player rank="17" nick="LULA" level="14" platform="mobile" kills="641" deaths="920" headshots="272" matches="77"/>
-  <player rank="18" nick="Mad_maxX" level="14" platform="mobile" kills="533" deaths="654" headshots="233" matches="81"/>
+  <player rank="17" nick="LULA" level="14" platform="mobile" kills="649" deaths="921" headshots="275" matches="78"/>
+  <player rank="18" nick="Mad_maxX" level="14" platform="mobile" kills="547" deaths="668" headshots="236" matches="83"/>
   <player rank="19" nick="TROPA_DO_SAPO" level="11" platform="pc" kills="528" deaths="444" headshots="247" matches="38"/>
-  <player rank="20" nick="FALLEN" level="10" platform="mobile" kills="357" deaths="394" headshots="156" matches="33"/>
-  <player rank="21" nick="OV3R_LORD" level="11" platform="pc" kills="274" deaths="263" headshots="107" matches="27"/>
+  <player rank="20" nick="FALLEN" level="10" platform="mobile" kills="362" deaths="397" headshots="160" matches="34"/>
+  <player rank="21" nick="OV3R_LORD" level="11" platform="pc" kills="290" deaths="270" headshots="115" matches="28"/>
   <player rank="22" nick="LaMorte" level="9" platform="pc" kills="258" deaths="221" headshots="126" matches="20"/>
   <player rank="23" nick="Klaus7" level="9" platform="mobile" kills="177" deaths="122" headshots="83" matches="19"/>
   <player rank="24" nick="Melissa" level="8" platform="mobile" kills="165" deaths="312" headshots="58" matches="33"/>
@@ -36,9 +36,9 @@
   <player rank="34" nick="minilouco" level="5" platform="mobile" kills="53" deaths="125" headshots="17" matches="13"/>
   <player rank="35" nick="DOM" level="4" platform="pc" kills="29" deaths="26" headshots="11" matches="2"/>
   <player rank="36" nick="Wenk" level="4" platform="pc" kills="25" deaths="35" headshots="12" matches="3"/>
-  <player rank="37" nick="zara" level="3" platform="pc" kills="24" deaths="53" headshots="14" matches="2"/>
-  <player rank="38" nick="Viajants" level="3" platform="pc" kills="21" deaths="35" headshots="8" matches="4"/>
-  <player rank="39" nick="MDK-EsCoBaR" level="4" platform="pc" kills="20" deaths="33" headshots="10" matches="7"/>
+  <player rank="37" nick="MDK-EsCoBaR" level="4" platform="pc" kills="24" deaths="40" headshots="11" matches="9"/>
+  <player rank="38" nick="zara" level="3" platform="pc" kills="24" deaths="53" headshots="14" matches="2"/>
+  <player rank="39" nick="Viajants" level="3" platform="pc" kills="21" deaths="35" headshots="8" matches="4"/>
   <player rank="40" nick="LulinhaKill" level="2" platform="pc" kills="20" deaths="47" headshots="10" matches="3"/>
   <player rank="41" nick="RainhaDaMorte" level="5" platform="mobile" kills="19" deaths="65" headshots="6" matches="9"/>
   <player rank="42" nick="BarbasCol" level="4" platform="mobile" kills="18" deaths="82" headshots="8" matches="8"/>
@@ -64,93 +64,93 @@
   <player rank="62" nick="GAYNARDO" level="2" platform="mobile" kills="3" deaths="5" headshots="1" matches="1"/>
   <player rank="63" nick="GOODLIKE" level="2" platform="pc" kills="3" deaths="10" headshots="1" matches="2"/>
   <player rank="64" nick="yee" level="1" platform="pc" kills="2" deaths="6" headshots="1" matches="2"/>
-  <player rank="65" nick="Juarez" level="1" platform="mobile" kills="1" deaths="82" headshots="1" matches="2"/>
-  <player rank="66" nick="jony" level="1" platform="mobile" kills="1" deaths="2" headshots="0" matches="2"/>
-  <player rank="67" nick="Tejota" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="2"/>
-  <player rank="68" nick="EL_TRI-PE" level="3" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="69" nick="MADARA_UCHIHA" level="2" platform="unknown" kills="0" deaths="20" headshots="0" matches="2"/>
-  <player rank="70" nick="DON_MARTINS" level="2" platform="unknown" kills="0" deaths="3" headshots="0" matches="1"/>
-  <player rank="71" nick="last" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="72" nick="dede" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="73" nick="LDS_DosSantos" level="2" platform="unknown" kills="0" deaths="6" headshots="0" matches="2"/>
-  <player rank="74" nick="turKo" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="1"/>
-  <player rank="75" nick="DETED" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="76" nick="Fulano" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="77" nick="mauk" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="2"/>
-  <player rank="78" nick="blackgwm" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="1"/>
-  <player rank="79" nick="CAPTAIN" level="1" platform="unknown" kills="0" deaths="17" headshots="0" matches="1"/>
-  <player rank="80" nick="MANOLOKO_ZS" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="81" nick="marinhofk" level="1" platform="unknown" kills="0" deaths="3" headshots="0" matches="1"/>
-  <player rank="82" nick="MatadorBR" level="1" platform="unknown" kills="0" deaths="6" headshots="0" matches="3"/>
-  <player rank="83" nick="Alegamergeek" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="2"/>
-  <player rank="84" nick="chanancanan" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="85" nick="lucasxit0011" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="86" nick="Tenebroso" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="1"/>
-  <player rank="87" nick="LG-K10" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="88" nick="Probe25588" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="89" nick="ProbeB2" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="90" nick="Testera2" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="1"/>
-  <player rank="91" nick="Testera_99" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="92" nick="TesteraX" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="93" nick="TSTERA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="94" nick="QpTKbb" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="95" nick="JkH2Uvz267" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="96" nick="CVS9HA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="97" nick="GE9LJ9j7m" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="98" nick="RE2AuTtt" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="99" nick="GxLupyZd6" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="100" nick="CxpsjmP6" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="101" nick="Q3rrCE" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="102" nick="MmW3Qhg" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="103" nick="GvnwegeeT7" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="104" nick="Rtr6GwfQG" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="105" nick="Jr9BaAkWDU" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="106" nick="JN47FPf" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="107" nick="DF2ATLP37" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="108" nick="QiksH53a" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="109" nick="Z7DFdzXgyH" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="110" nick="JzA8EGLESp" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="111" nick="R87LhXoVJ" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="112" nick="CoZR7VJgg" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="113" nick="WtkNbtJN7g" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="114" nick="KNgBrVYVm2" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="115" nick="GxiTHXm" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="116" nick="BPtUc6p7" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="117" nick="MdGNB6f" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="118" nick="GjYS3Q9M" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="119" nick="EYpHKxFeg" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="120" nick="HvQdP2LKc" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="121" nick="GMjyDrCs" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="122" nick="Qjuxge" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="123" nick="FbvBd8BVv" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="124" nick="EuH2fcw" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="125" nick="DxPtmmmJH" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="126" nick="ZNX4HSv" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="127" nick="Va46PxPo" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="128" nick="JdLYJi" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="129" nick="QPeko66" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="130" nick="Ds5PNu8" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="131" nick="KpXpChSA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="132" nick="YHXANn34f" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="133" nick="LwgNCMw" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="134" nick="HC4p57SQ" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="135" nick="VASCO" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="136" nick="LABUDA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="137" nick="KiwiCabreaoo" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="1"/>
-  <player rank="138" nick="CARECA" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="1"/>
-  <player rank="139" nick="fuiroslpkl" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="140" nick="weslei" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="1"/>
-  <player rank="141" nick="Bot1" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="142" nick="DMG2" level="1" platform="unknown" kills="0" deaths="5" headshots="0" matches="2"/>
-  <player rank="143" nick="Luukas" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="144" nick="JejeSincero" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="145" nick="volkov" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="146" nick="ReXpecT" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="147" nick="Tekazin" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="148" nick="FARRAEL" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="149" nick="XxVictorxX" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="150" nick="-LourinN-" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="151" nick="xvideo99" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="152" nick="thur_ofc" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="153" nick="ZERO" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="65" nick="ZERO" level="2" platform="mobile" kills="1" deaths="19" headshots="0" matches="2"/>
+  <player rank="66" nick="Juarez" level="1" platform="mobile" kills="1" deaths="82" headshots="1" matches="2"/>
+  <player rank="67" nick="jony" level="1" platform="mobile" kills="1" deaths="2" headshots="0" matches="2"/>
+  <player rank="68" nick="Tejota" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="2"/>
+  <player rank="69" nick="EL_TRI-PE" level="3" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="70" nick="MADARA_UCHIHA" level="2" platform="unknown" kills="0" deaths="20" headshots="0" matches="2"/>
+  <player rank="71" nick="DON_MARTINS" level="2" platform="unknown" kills="0" deaths="3" headshots="0" matches="1"/>
+  <player rank="72" nick="last" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="73" nick="dede" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="74" nick="LDS_DosSantos" level="2" platform="unknown" kills="0" deaths="6" headshots="0" matches="2"/>
+  <player rank="75" nick="turKo" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="1"/>
+  <player rank="76" nick="DETED" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="77" nick="Fulano" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="78" nick="mauk" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="2"/>
+  <player rank="79" nick="blackgwm" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="1"/>
+  <player rank="80" nick="CAPTAIN" level="1" platform="unknown" kills="0" deaths="17" headshots="0" matches="1"/>
+  <player rank="81" nick="MANOLOKO_ZS" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="82" nick="marinhofk" level="1" platform="unknown" kills="0" deaths="3" headshots="0" matches="1"/>
+  <player rank="83" nick="MatadorBR" level="1" platform="unknown" kills="0" deaths="6" headshots="0" matches="3"/>
+  <player rank="84" nick="Alegamergeek" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="2"/>
+  <player rank="85" nick="chanancanan" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="86" nick="lucasxit0011" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="87" nick="Tenebroso" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="1"/>
+  <player rank="88" nick="LG-K10" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="89" nick="Probe25588" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="90" nick="ProbeB2" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="91" nick="Testera2" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="1"/>
+  <player rank="92" nick="Testera_99" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="93" nick="TesteraX" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="94" nick="TSTERA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="95" nick="QpTKbb" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="96" nick="JkH2Uvz267" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="97" nick="CVS9HA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="98" nick="GE9LJ9j7m" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="99" nick="RE2AuTtt" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="100" nick="GxLupyZd6" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="101" nick="CxpsjmP6" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="102" nick="Q3rrCE" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="103" nick="MmW3Qhg" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="104" nick="GvnwegeeT7" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="105" nick="Rtr6GwfQG" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="106" nick="Jr9BaAkWDU" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="107" nick="JN47FPf" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="108" nick="DF2ATLP37" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="109" nick="QiksH53a" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="110" nick="Z7DFdzXgyH" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="111" nick="JzA8EGLESp" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="112" nick="R87LhXoVJ" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="113" nick="CoZR7VJgg" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="114" nick="WtkNbtJN7g" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="115" nick="KNgBrVYVm2" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="116" nick="GxiTHXm" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="117" nick="BPtUc6p7" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="118" nick="MdGNB6f" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="119" nick="GjYS3Q9M" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="120" nick="EYpHKxFeg" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="121" nick="HvQdP2LKc" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="122" nick="GMjyDrCs" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="123" nick="Qjuxge" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="124" nick="FbvBd8BVv" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="125" nick="EuH2fcw" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="126" nick="DxPtmmmJH" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="127" nick="ZNX4HSv" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="128" nick="Va46PxPo" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="129" nick="JdLYJi" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="130" nick="QPeko66" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="131" nick="Ds5PNu8" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="132" nick="KpXpChSA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="133" nick="YHXANn34f" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="134" nick="LwgNCMw" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="135" nick="HC4p57SQ" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="136" nick="VASCO" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="137" nick="LABUDA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="138" nick="KiwiCabreaoo" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="1"/>
+  <player rank="139" nick="CARECA" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="1"/>
+  <player rank="140" nick="fuiroslpkl" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="141" nick="weslei" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="1"/>
+  <player rank="142" nick="Bot1" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="143" nick="DMG2" level="1" platform="unknown" kills="0" deaths="5" headshots="0" matches="2"/>
+  <player rank="144" nick="Luukas" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="145" nick="JejeSincero" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="146" nick="volkov" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="147" nick="ReXpecT" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="148" nick="Tekazin" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="149" nick="FARRAEL" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="150" nick="XxVictorxX" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="151" nick="-LourinN-" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="152" nick="xvideo99" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="153" nick="thur_ofc" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
