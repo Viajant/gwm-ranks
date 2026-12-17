@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-16T20:08:36-03:00" players="141">
+<ranks updated="2026-12-16T20:58:36-03:00" players="141">
   <player rank="1" nick="LENDA" level="20" platform="mobile" kills="2304" deaths="1258" headshots="1086" matches="121"/>
-  <player rank="2" nick="FuZzYbRuXo0cUlTo" level="19" platform="mobile" kills="1733" deaths="1156" headshots="616" matches="145"/>
+  <player rank="2" nick="FuZzYbRuXo0cUlTo" level="19" platform="mobile" kills="1782" deaths="1180" headshots="635" matches="149"/>
   <player rank="3" nick="MILK" level="16" platform="mobile" kills="1367" deaths="934" headshots="391" matches="89"/>
   <player rank="4" nick="OUSADO" level="16" platform="mobile" kills="975" deaths="734" headshots="431" matches="80"/>
   <player rank="5" nick="Souzaa4" level="14" platform="mobile" kills="917" deaths="687" headshots="461" matches="61"/>
@@ -11,10 +11,10 @@
   <player rank="9" nick="Winchester" level="15" platform="mobile" kills="798" deaths="960" headshots="349" matches="96"/>
   <player rank="10" nick="LD_NINJA" level="14" platform="mobile" kills="694" deaths="763" headshots="266" matches="76"/>
   <player rank="11" nick="DANGER" level="13" platform="mobile" kills="631" deaths="834" headshots="246" matches="60"/>
-  <player rank="12" nick="Y__A__K__U__Z__A" level="14" platform="mobile" kills="584" deaths="742" headshots="222" matches="69"/>
-  <player rank="13" nick="HighOne" level="13" platform="mobile" kills="572" deaths="363" headshots="234" matches="29"/>
-  <player rank="14" nick="BL4CKBL4ZE" level="13" platform="mobile" kills="532" deaths="459" headshots="183" matches="53"/>
-  <player rank="15" nick="Buck" level="13" platform="mobile" kills="511" deaths="477" headshots="206" matches="36"/>
+  <player rank="12" nick="HighOne" level="13" platform="mobile" kills="589" deaths="378" headshots="240" matches="31"/>
+  <player rank="13" nick="Y__A__K__U__Z__A" level="14" platform="mobile" kills="584" deaths="742" headshots="222" matches="69"/>
+  <player rank="14" nick="BL4CKBL4ZE" level="13" platform="mobile" kills="533" deaths="459" headshots="183" matches="54"/>
+  <player rank="15" nick="Buck" level="13" platform="mobile" kills="514" deaths="487" headshots="207" matches="38"/>
   <player rank="16" nick="Mad_maxX" level="13" platform="mobile" kills="473" deaths="598" headshots="205" matches="72"/>
   <player rank="17" nick="LULA" level="12" platform="mobile" kills="400" deaths="634" headshots="156" matches="54"/>
   <player rank="18" nick="Apollo" level="10" platform="pc" kills="384" deaths="316" headshots="179" matches="26"/>
@@ -26,31 +26,31 @@
   <player rank="24" nick="Klaus7" level="8" platform="mobile" kills="119" deaths="72" headshots="55" matches="13"/>
   <player rank="25" nick="Melissa" level="6" platform="mobile" kills="95" deaths="192" headshots="31" matches="17"/>
   <player rank="26" nick="Mozao_play333" level="7" platform="mobile" kills="94" deaths="218" headshots="28" matches="12"/>
-  <player rank="27" nick="BjornIronside" level="6" platform="mobile" kills="65" deaths="107" headshots="20" matches="9"/>
+  <player rank="27" nick="BjornIronside" level="6" platform="mobile" kills="93" deaths="143" headshots="28" matches="12"/>
   <player rank="28" nick="RatasDeMal" level="5" platform="pc" kills="63" deaths="144" headshots="17" matches="7"/>
-  <player rank="29" nick="_BrunoT_" level="5" platform="mobile" kills="55" deaths="129" headshots="24" matches="7"/>
-  <player rank="30" nick="luluzinha" level="5" platform="mobile" kills="53" deaths="157" headshots="16" matches="14"/>
-  <player rank="31" nick="PeterX" level="5" platform="pc" kills="48" deaths="40" headshots="16" matches="7"/>
+  <player rank="29" nick="PeterX" level="5" platform="pc" kills="58" deaths="47" headshots="20" matches="8"/>
+  <player rank="30" nick="_BrunoT_" level="5" platform="mobile" kills="55" deaths="129" headshots="24" matches="7"/>
+  <player rank="31" nick="luluzinha" level="5" platform="mobile" kills="53" deaths="157" headshots="16" matches="14"/>
   <player rank="32" nick="Tilelen" level="5" platform="pc" kills="40" deaths="28" headshots="11" matches="4"/>
   <player rank="33" nick="minilouco" level="4" platform="mobile" kills="32" deaths="74" headshots="9" matches="6"/>
   <player rank="34" nick="DOM" level="4" platform="pc" kills="29" deaths="26" headshots="11" matches="2"/>
   <player rank="35" nick="Wenk" level="4" platform="pc" kills="25" deaths="35" headshots="12" matches="3"/>
-  <player rank="36" nick="BarbasCol" level="4" platform="mobile" kills="18" deaths="82" headshots="8" matches="8"/>
-  <player rank="37" nick="UMDOIS" level="3" platform="mobile" kills="17" deaths="57" headshots="5" matches="4"/>
-  <player rank="38" nick="gdff" level="1" platform="pc" kills="14" deaths="18" headshots="5" matches="3"/>
-  <player rank="39" nick="elbendito" level="4" platform="mobile" kills="13" deaths="98" headshots="5" matches="5"/>
-  <player rank="40" nick="viuva" level="4" platform="mobile" kills="12" deaths="29" headshots="4" matches="7"/>
-  <player rank="41" nick="TheKOG" level="3" platform="pc" kills="12" deaths="6" headshots="5" matches="1"/>
-  <player rank="42" nick="linop" level="3" platform="pc" kills="11" deaths="38" headshots="6" matches="6"/>
-  <player rank="43" nick="Kant7" level="3" platform="mobile" kills="11" deaths="41" headshots="3" matches="2"/>
-  <player rank="44" nick="MaestroDaMorte" level="3" platform="mobile" kills="10" deaths="13" headshots="2" matches="4"/>
-  <player rank="45" nick="Lulinha" level="2" platform="pc" kills="10" deaths="30" headshots="4" matches="3"/>
-  <player rank="46" nick="babalu" level="2" platform="pc" kills="10" deaths="16" headshots="1" matches="1"/>
-  <player rank="47" nick="Lxlean" level="3" platform="mobile" kills="9" deaths="59" headshots="2" matches="12"/>
-  <player rank="48" nick="MDK-EsCoBaR" level="3" platform="pc" kills="9" deaths="16" headshots="5" matches="4"/>
-  <player rank="49" nick="Viajants" level="3" platform="pc" kills="9" deaths="14" headshots="3" matches="2"/>
-  <player rank="50" nick="MIRELLAks" level="3" platform="pc" kills="8" deaths="28" headshots="4" matches="1"/>
-  <player rank="51" nick="RainhaDaMorte" level="4" platform="mobile" kills="7" deaths="17" headshots="1" matches="2"/>
+  <player rank="36" nick="MDK-EsCoBaR" level="4" platform="pc" kills="20" deaths="33" headshots="10" matches="7"/>
+  <player rank="37" nick="BarbasCol" level="4" platform="mobile" kills="18" deaths="82" headshots="8" matches="8"/>
+  <player rank="38" nick="UMDOIS" level="3" platform="mobile" kills="17" deaths="57" headshots="5" matches="4"/>
+  <player rank="39" nick="gdff" level="1" platform="pc" kills="14" deaths="18" headshots="5" matches="3"/>
+  <player rank="40" nick="elbendito" level="4" platform="mobile" kills="13" deaths="98" headshots="5" matches="5"/>
+  <player rank="41" nick="viuva" level="4" platform="mobile" kills="12" deaths="29" headshots="4" matches="7"/>
+  <player rank="42" nick="Viajants" level="3" platform="pc" kills="12" deaths="17" headshots="5" matches="3"/>
+  <player rank="43" nick="TheKOG" level="3" platform="pc" kills="12" deaths="6" headshots="5" matches="1"/>
+  <player rank="44" nick="RainhaDaMorte" level="4" platform="mobile" kills="11" deaths="27" headshots="3" matches="3"/>
+  <player rank="45" nick="linop" level="3" platform="pc" kills="11" deaths="38" headshots="6" matches="7"/>
+  <player rank="46" nick="Kant7" level="3" platform="mobile" kills="11" deaths="41" headshots="3" matches="2"/>
+  <player rank="47" nick="MaestroDaMorte" level="3" platform="mobile" kills="10" deaths="13" headshots="2" matches="4"/>
+  <player rank="48" nick="Lulinha" level="2" platform="pc" kills="10" deaths="30" headshots="4" matches="3"/>
+  <player rank="49" nick="babalu" level="2" platform="pc" kills="10" deaths="16" headshots="1" matches="1"/>
+  <player rank="50" nick="Lxlean" level="3" platform="mobile" kills="9" deaths="59" headshots="2" matches="12"/>
+  <player rank="51" nick="MIRELLAks" level="3" platform="pc" kills="8" deaths="28" headshots="4" matches="1"/>
   <player rank="52" nick="BalaTensa" level="2" platform="pc" kills="7" deaths="25" headshots="0" matches="2"/>
   <player rank="53" nick="zzPiNGUiMzz" level="3" platform="mobile" kills="5" deaths="23" headshots="1" matches="4"/>
   <player rank="54" nick="LABUDAK" level="3" platform="mobile" kills="5" deaths="23" headshots="2" matches="2"/>
