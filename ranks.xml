@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-17T22:48:36-03:00" players="154">
-  <player rank="1" nick="LENDA" level="21" platform="mobile" kills="3021" deaths="1726" headshots="1461" matches="158"/>
+<ranks updated="2026-12-17T23:13:36-03:00" players="156">
+  <player rank="1" nick="LENDA" level="21" platform="mobile" kills="3111" deaths="1791" headshots="1508" matches="160"/>
   <player rank="2" nick="FuzZyBrUxO0CuLtO" level="20" platform="mobile" kills="2454" deaths="1567" headshots="919" matches="188"/>
   <player rank="3" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="4" nick="RAGNAR" level="18" platform="pc" kills="1430" deaths="675" headshots="650" matches="64"/>
-  <player rank="5" nick="Matheus" level="17" platform="mobile" kills="1275" deaths="2277" headshots="507" matches="160"/>
-  <player rank="6" nick="Da_Glock_FP" level="17" platform="mobile" kills="1245" deaths="1448" headshots="554" matches="124"/>
-  <player rank="7" nick="RUANGAMER" level="17" platform="mobile" kills="1188" deaths="1568" headshots="462" matches="120"/>
+  <player rank="5" nick="Matheus" level="17" platform="mobile" kills="1317" deaths="2365" headshots="528" matches="162"/>
+  <player rank="6" nick="Da_Glock_FP" level="17" platform="mobile" kills="1314" deaths="1520" headshots="591" matches="126"/>
+  <player rank="7" nick="RUANGAMER" level="18" platform="mobile" kills="1253" deaths="1639" headshots="493" matches="122"/>
   <player rank="8" nick="OUSADO" level="17" platform="mobile" kills="1182" deaths="877" headshots="541" matches="99"/>
-  <player rank="9" nick="Souzaa4" level="15" platform="mobile" kills="1039" deaths="820" headshots="527" matches="67"/>
+  <player rank="9" nick="Souzaa4" level="15" platform="mobile" kills="1128" deaths="886" headshots="578" matches="69"/>
   <player rank="10" nick="LD_NINJA" level="16" platform="mobile" kills="1005" deaths="1043" headshots="364" matches="97"/>
-  <player rank="11" nick="Sapo_Rico" level="15" platform="pc" kills="846" deaths="960" headshots="321" matches="73"/>
+  <player rank="11" nick="Sapo_Rico" level="15" platform="pc" kills="896" deaths="1000" headshots="342" matches="74"/>
   <player rank="12" nick="Buck" level="15" platform="mobile" kills="830" deaths="808" headshots="343" matches="57"/>
   <player rank="13" nick="HighOne" level="14" platform="mobile" kills="752" deaths="499" headshots="305" matches="36"/>
   <player rank="14" nick="LULA" level="14" platform="mobile" kills="750" deaths="1073" headshots="312" matches="84"/>
   <player rank="15" nick="DANGER" level="14" platform="mobile" kills="743" deaths="985" headshots="293" matches="67"/>
   <player rank="16" nick="BL4CKBL4ZE" level="15" platform="mobile" kills="718" deaths="603" headshots="255" matches="71"/>
   <player rank="17" nick="Y__A__K__U__Z__A" level="15" platform="mobile" kills="702" deaths="874" headshots="265" matches="78"/>
-  <player rank="18" nick="Mad_maxX" level="14" platform="mobile" kills="612" deaths="750" headshots="263" matches="89"/>
-  <player rank="19" nick="TROPA_DO_SAPO" level="11" platform="pc" kills="533" deaths="449" headshots="248" matches="39"/>
+  <player rank="18" nick="TROPA_DO_SAPO" level="12" platform="pc" kills="621" deaths="532" headshots="290" matches="41"/>
+  <player rank="19" nick="Mad_maxX" level="14" platform="mobile" kills="612" deaths="750" headshots="263" matches="89"/>
   <player rank="20" nick="OV3R_LORD" level="13" platform="pc" kills="476" deaths="407" headshots="184" matches="36"/>
   <player rank="21" nick="LaMorte" level="11" platform="pc" kills="386" deaths="356" headshots="207" matches="24"/>
   <player rank="22" nick="FALLEN" level="11" platform="mobile" kills="365" deaths="404" headshots="161" matches="36"/>
@@ -154,4 +154,6 @@
   <player rank="152" nick="-LourinN-" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="153" nick="xvideo99" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="154" nick="thur_ofc" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="155" nick="gaspar571" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="156" nick="Panda" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
