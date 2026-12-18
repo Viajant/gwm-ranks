@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-18T13:23:36-03:00" players="156">
-  <player rank="1" nick="LENDA" level="22" platform="mobile" kills="3447" deaths="2026" headshots="1699" matches="169"/>
-  <player rank="2" nick="FuzZyBrUxO0CuLtO" level="21" platform="mobile" kills="2557" deaths="1640" headshots="965" matches="192"/>
-  <player rank="3" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
-  <player rank="4" nick="Matheus" level="18" platform="mobile" kills="1516" deaths="2671" headshots="624" matches="172"/>
-  <player rank="5" nick="RAGNAR" level="18" platform="pc" kills="1510" deaths="722" headshots="675" matches="66"/>
+<ranks updated="2026-12-18T13:48:36-03:00" players="156">
+  <player rank="1" nick="LENDA" level="22" platform="mobile" kills="3519" deaths="2084" headshots="1734" matches="171"/>
+  <player rank="2" nick="FuzZyBrUxO0CuLtO" level="21" platform="mobile" kills="2575" deaths="1661" headshots="971" matches="193"/>
+  <player rank="3" nick="RAGNAR" level="19" platform="pc" kills="1585" deaths="756" headshots="715" matches="67"/>
+  <player rank="4" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
+  <player rank="5" nick="Matheus" level="18" platform="mobile" kills="1518" deaths="2672" headshots="626" matches="173"/>
   <player rank="6" nick="Da_Glock_FP" level="18" platform="mobile" kills="1493" deaths="1697" headshots="673" matches="132"/>
-  <player rank="7" nick="RUANGAMER" level="19" platform="mobile" kills="1457" deaths="1933" headshots="567" matches="131"/>
-  <player rank="8" nick="Souzaa4" level="16" platform="mobile" kills="1344" deaths="1084" headshots="689" matches="77"/>
+  <player rank="7" nick="RUANGAMER" level="19" platform="mobile" kills="1459" deaths="1940" headshots="568" matches="132"/>
+  <player rank="8" nick="Souzaa4" level="17" platform="mobile" kills="1381" deaths="1140" headshots="707" matches="79"/>
   <player rank="9" nick="OUSADO" level="18" platform="mobile" kills="1284" deaths="938" headshots="594" matches="104"/>
   <player rank="10" nick="Buck" level="16" platform="mobile" kills="1019" deaths="994" headshots="447" matches="62"/>
   <player rank="11" nick="LD_NINJA" level="16" platform="mobile" kills="1005" deaths="1043" headshots="364" matches="97"/>
   <player rank="12" nick="Sapo_Rico" level="15" platform="pc" kills="995" deaths="1111" headshots="374" matches="81"/>
-  <player rank="13" nick="LULA" level="15" platform="mobile" kills="765" deaths="1101" headshots="316" matches="85"/>
+  <player rank="13" nick="LULA" level="15" platform="mobile" kills="795" deaths="1150" headshots="331" matches="86"/>
   <player rank="14" nick="HighOne" level="14" platform="mobile" kills="752" deaths="499" headshots="305" matches="36"/>
   <player rank="15" nick="DANGER" level="14" platform="mobile" kills="743" deaths="985" headshots="293" matches="67"/>
   <player rank="16" nick="TROPA_DO_SAPO" level="13" platform="pc" kills="741" deaths="642" headshots="346" matches="45"/>
