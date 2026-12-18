@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-18T00:53:36-03:00" players="156">
+<ranks updated="2026-12-18T01:18:36-03:00" players="156">
   <player rank="1" nick="LENDA" level="21" platform="mobile" kills="3351" deaths="1954" headshots="1654" matches="165"/>
   <player rank="2" nick="FuzZyBrUxO0CuLtO" level="20" platform="mobile" kills="2454" deaths="1567" headshots="919" matches="188"/>
   <player rank="3" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="4" nick="Da_Glock_FP" level="18" platform="mobile" kills="1493" deaths="1697" headshots="673" matches="132"/>
-  <player rank="5" nick="Matheus" level="18" platform="mobile" kills="1460" deaths="2567" headshots="599" matches="167"/>
+  <player rank="5" nick="Matheus" level="18" platform="mobile" kills="1477" deaths="2597" headshots="608" matches="169"/>
   <player rank="6" nick="RAGNAR" level="18" platform="pc" kills="1430" deaths="675" headshots="650" matches="64"/>
   <player rank="7" nick="RUANGAMER" level="18" platform="mobile" kills="1410" deaths="1844" headshots="559" matches="127"/>
-  <player rank="8" nick="Souzaa4" level="16" platform="mobile" kills="1332" deaths="1066" headshots="685" matches="75"/>
-  <player rank="9" nick="OUSADO" level="17" platform="mobile" kills="1185" deaths="879" headshots="543" matches="100"/>
+  <player rank="8" nick="Souzaa4" level="16" platform="mobile" kills="1333" deaths="1070" headshots="686" matches="76"/>
+  <player rank="9" nick="OUSADO" level="18" platform="mobile" kills="1226" deaths="893" headshots="557" matches="102"/>
   <player rank="10" nick="Buck" level="16" platform="mobile" kills="1019" deaths="994" headshots="447" matches="62"/>
   <player rank="11" nick="LD_NINJA" level="16" platform="mobile" kills="1005" deaths="1043" headshots="364" matches="97"/>
-  <player rank="12" nick="Sapo_Rico" level="15" platform="pc" kills="969" deaths="1081" headshots="366" matches="79"/>
+  <player rank="12" nick="Sapo_Rico" level="15" platform="pc" kills="995" deaths="1111" headshots="374" matches="81"/>
   <player rank="13" nick="HighOne" level="14" platform="mobile" kills="752" deaths="499" headshots="305" matches="36"/>
   <player rank="14" nick="LULA" level="14" platform="mobile" kills="750" deaths="1073" headshots="312" matches="84"/>
   <player rank="15" nick="DANGER" level="14" platform="mobile" kills="743" deaths="985" headshots="293" matches="67"/>
@@ -19,11 +19,11 @@
   <player rank="17" nick="BL4CKBL4ZE" level="15" platform="mobile" kills="718" deaths="603" headshots="255" matches="71"/>
   <player rank="18" nick="Y__A__K__U__Z__A" level="15" platform="mobile" kills="702" deaths="874" headshots="265" matches="78"/>
   <player rank="19" nick="Mad_maxX" level="15" platform="mobile" kills="696" deaths="855" headshots="306" matches="94"/>
-  <player rank="20" nick="LaMorte" level="12" platform="pc" kills="578" deaths="492" headshots="309" matches="29"/>
+  <player rank="20" nick="LaMorte" level="12" platform="pc" kills="586" deaths="498" headshots="313" matches="30"/>
   <player rank="21" nick="OV3R_LORD" level="13" platform="pc" kills="476" deaths="407" headshots="184" matches="36"/>
   <player rank="22" nick="FALLEN" level="11" platform="mobile" kills="365" deaths="404" headshots="161" matches="36"/>
-  <player rank="23" nick="Klaus7" level="9" platform="mobile" kills="177" deaths="122" headshots="83" matches="19"/>
-  <player rank="24" nick="Melissa" level="8" platform="mobile" kills="165" deaths="316" headshots="58" matches="35"/>
+  <player rank="23" nick="Melissa" level="9" platform="mobile" kills="184" deaths="344" headshots="63" matches="37"/>
+  <player rank="24" nick="Klaus7" level="9" platform="mobile" kills="177" deaths="122" headshots="83" matches="19"/>
   <player rank="25" nick="MATOUVIROUVIADO" level="6" platform="pc" kills="164" deaths="203" headshots="62" matches="12"/>
   <player rank="26" nick="BjornIronside" level="7" platform="mobile" kills="136" deaths="217" headshots="45" matches="18"/>
   <player rank="27" nick="ViniciusBR" level="7" platform="pc" kills="133" deaths="93" headshots="62" matches="4"/>
