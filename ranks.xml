@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-18T12:08:36-03:00" players="156">
-  <player rank="1" nick="LENDA" level="21" platform="mobile" kills="3351" deaths="1954" headshots="1654" matches="165"/>
-  <player rank="2" nick="FuzZyBrUxO0CuLtO" level="20" platform="mobile" kills="2454" deaths="1567" headshots="919" matches="188"/>
+<ranks updated="2026-12-18T12:58:36-03:00" players="156">
+  <player rank="1" nick="LENDA" level="22" platform="mobile" kills="3375" deaths="1968" headshots="1665" matches="168"/>
+  <player rank="2" nick="FuzZyBrUxO0CuLtO" level="20" platform="mobile" kills="2482" deaths="1578" headshots="934" matches="191"/>
   <player rank="3" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="4" nick="Matheus" level="18" platform="mobile" kills="1516" deaths="2671" headshots="624" matches="172"/>
   <player rank="5" nick="Da_Glock_FP" level="18" platform="mobile" kills="1493" deaths="1697" headshots="673" matches="132"/>
-  <player rank="6" nick="RAGNAR" level="18" platform="pc" kills="1430" deaths="675" headshots="650" matches="64"/>
-  <player rank="7" nick="RUANGAMER" level="18" platform="mobile" kills="1410" deaths="1844" headshots="559" matches="127"/>
+  <player rank="6" nick="RAGNAR" level="18" platform="pc" kills="1438" deaths="677" headshots="653" matches="65"/>
+  <player rank="7" nick="RUANGAMER" level="18" platform="mobile" kills="1422" deaths="1868" headshots="560" matches="130"/>
   <player rank="8" nick="Souzaa4" level="16" platform="mobile" kills="1333" deaths="1070" headshots="686" matches="76"/>
   <player rank="9" nick="OUSADO" level="18" platform="mobile" kills="1284" deaths="938" headshots="594" matches="104"/>
   <player rank="10" nick="Buck" level="16" platform="mobile" kills="1019" deaths="994" headshots="447" matches="62"/>
@@ -16,8 +16,8 @@
   <player rank="14" nick="LULA" level="15" platform="mobile" kills="750" deaths="1073" headshots="312" matches="84"/>
   <player rank="15" nick="DANGER" level="14" platform="mobile" kills="743" deaths="985" headshots="293" matches="67"/>
   <player rank="16" nick="TROPA_DO_SAPO" level="13" platform="pc" kills="741" deaths="642" headshots="346" matches="45"/>
-  <player rank="17" nick="BL4CKBL4ZE" level="15" platform="mobile" kills="718" deaths="603" headshots="255" matches="71"/>
-  <player rank="18" nick="Y__A__K__U__Z__A" level="15" platform="mobile" kills="702" deaths="874" headshots="265" matches="78"/>
+  <player rank="17" nick="Y__A__K__U__Z__A" level="15" platform="mobile" kills="718" deaths="897" headshots="269" matches="81"/>
+  <player rank="18" nick="BL4CKBL4ZE" level="15" platform="mobile" kills="718" deaths="603" headshots="255" matches="71"/>
   <player rank="19" nick="Mad_maxX" level="15" platform="mobile" kills="696" deaths="855" headshots="306" matches="94"/>
   <player rank="20" nick="LaMorte" level="12" platform="pc" kills="586" deaths="498" headshots="313" matches="30"/>
   <player rank="21" nick="OV3R_LORD" level="13" platform="pc" kills="476" deaths="407" headshots="184" matches="36"/>
@@ -29,11 +29,11 @@
   <player rank="27" nick="ViniciusBR" level="7" platform="pc" kills="133" deaths="93" headshots="62" matches="4"/>
   <player rank="28" nick="Mozao_play333" level="7" platform="mobile" kills="94" deaths="218" headshots="28" matches="12"/>
   <player rank="29" nick="RatasDeMal" level="5" platform="pc" kills="63" deaths="144" headshots="17" matches="7"/>
-  <player rank="30" nick="PeterX" level="5" platform="pc" kills="58" deaths="47" headshots="20" matches="8"/>
-  <player rank="31" nick="Tilelen" level="6" platform="pc" kills="55" deaths="46" headshots="17" matches="6"/>
-  <player rank="32" nick="_BrunoT_" level="5" platform="mobile" kills="55" deaths="129" headshots="24" matches="7"/>
-  <player rank="33" nick="luluzinha" level="5" platform="mobile" kills="53" deaths="157" headshots="16" matches="14"/>
-  <player rank="34" nick="minilouco" level="5" platform="mobile" kills="53" deaths="125" headshots="17" matches="13"/>
+  <player rank="30" nick="minilouco" level="5" platform="mobile" kills="59" deaths="141" headshots="20" matches="15"/>
+  <player rank="31" nick="PeterX" level="5" platform="pc" kills="58" deaths="47" headshots="20" matches="8"/>
+  <player rank="32" nick="Tilelen" level="6" platform="pc" kills="55" deaths="46" headshots="17" matches="6"/>
+  <player rank="33" nick="_BrunoT_" level="5" platform="mobile" kills="55" deaths="129" headshots="24" matches="7"/>
+  <player rank="34" nick="luluzinha" level="6" platform="mobile" kills="54" deaths="164" headshots="16" matches="16"/>
   <player rank="35" nick="DOM" level="4" platform="pc" kills="29" deaths="26" headshots="11" matches="2"/>
   <player rank="36" nick="Wenk" level="4" platform="pc" kills="25" deaths="35" headshots="12" matches="3"/>
   <player rank="37" nick="MDK-EsCoBaR" level="4" platform="pc" kills="24" deaths="40" headshots="11" matches="9"/>
