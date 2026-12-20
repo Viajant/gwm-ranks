@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-20T09:08:37-03:00" players="161">
+<ranks updated="2026-12-20T09:58:37-03:00" players="162">
   <player rank="1" nick="LENDA" level="23" platform="mobile" kills="4114" deaths="2460" headshots="2053" matches="203"/>
   <player rank="2" nick="DEITOU_SEM_SONO" level="23" platform="mobile" kills="3420" deaths="2173" headshots="1277" matches="251"/>
   <player rank="3" nick="GAYNARDOO" level="20" platform="pc" kills="2042" deaths="974" headshots="922" matches="82"/>
@@ -161,4 +161,5 @@
   <player rank="159" nick="thur_ofc" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="160" nick="gaspar571" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="161" nick="KingJhol" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="162" nick="raeel__7" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
