@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-20T03:43:37-03:00" players="161">
+<ranks updated="2026-12-20T04:08:37-03:00" players="161">
   <player rank="1" nick="LENDA" level="23" platform="mobile" kills="4114" deaths="2460" headshots="2053" matches="203"/>
   <player rank="2" nick="DEITOU_SEM_SONO" level="23" platform="mobile" kills="3420" deaths="2173" headshots="1277" matches="251"/>
   <player rank="3" nick="GAYNARDOO" level="20" platform="pc" kills="2042" deaths="974" headshots="922" matches="82"/>
@@ -31,7 +31,7 @@
   <player rank="29" nick="minilouco" level="8" platform="mobile" kills="156" deaths="322" headshots="47" matches="38"/>
   <player rank="30" nick="TEXWILLER" level="8" platform="mobile" kills="145" deaths="351" headshots="43" matches="36"/>
   <player rank="31" nick="ViniciusBR" level="7" platform="pc" kills="133" deaths="93" headshots="62" matches="4"/>
-  <player rank="32" nick="OFFSET" level="6" platform="mobile" kills="104" deaths="213" headshots="42" matches="21"/>
+  <player rank="32" nick="OFFSET" level="7" platform="mobile" kills="104" deaths="213" headshots="42" matches="21"/>
   <player rank="33" nick="Tilelen" level="7" platform="pc" kills="87" deaths="57" headshots="25" matches="10"/>
   <player rank="34" nick="Margarett" level="6" platform="mobile" kills="80" deaths="122" headshots="31" matches="10"/>
   <player rank="35" nick="RatasDeMal" level="5" platform="pc" kills="63" deaths="144" headshots="17" matches="7"/>
