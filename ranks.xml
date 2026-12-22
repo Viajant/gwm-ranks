@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-22T10:18:38-03:00" players="175">
-  <player rank="1" nick="LENDA" level="25" platform="mobile" kills="5128" deaths="3001" headshots="2592" matches="262"/>
+<ranks updated="2026-12-22T10:43:38-03:00" players="175">
+  <player rank="1" nick="LENDA" level="25" platform="mobile" kills="5148" deaths="3010" headshots="2604" matches="264"/>
   <player rank="2" nick="FICA_FRIO_AE" level="24" platform="mobile" kills="4165" deaths="2648" headshots="1564" matches="311"/>
   <player rank="3" nick="Ze_Ninguem" level="22" platform="mobile" kills="2672" deaths="4610" headshots="1121" matches="321"/>
   <player rank="4" nick="L3ND4R1O" level="21" platform="pc" kills="2330" deaths="1119" headshots="1062" matches="103"/>
@@ -13,7 +13,7 @@
   <player rank="11" nick="AKADIZUMO" level="20" platform="mobile" kills="1707" deaths="1613" headshots="733" matches="110"/>
   <player rank="12" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="13" nick="GN-ROLEX" level="18" platform="mobile" kills="1337" deaths="1003" headshots="678" matches="105"/>
-  <player rank="14" nick="TROPA_DO_SAPO" level="16" platform="pc" kills="1279" deaths="1111" headshots="599" matches="85"/>
+  <player rank="14" nick="TROPA_DO_SAPO" level="16" platform="pc" kills="1288" deaths="1131" headshots="603" matches="87"/>
   <player rank="15" nick="LULA" level="18" platform="mobile" kills="1268" deaths="1622" headshots="533" matches="130"/>
   <player rank="16" nick="Y__A__K__U__Z__A" level="18" platform="mobile" kills="1157" deaths="1385" headshots="429" matches="125"/>
   <player rank="17" nick="BL4CKBL4ZE" level="18" platform="mobile" kills="1132" deaths="939" headshots="409" matches="103"/>
