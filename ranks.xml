@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-22T12:23:38-03:00" players="175">
-  <player rank="1" nick="LENDA" level="25" platform="mobile" kills="5168" deaths="3013" headshots="2613" matches="266"/>
+<ranks updated="2026-12-22T12:48:38-03:00" players="175">
+  <player rank="1" nick="LENDA" level="25" platform="mobile" kills="5196" deaths="3013" headshots="2630" matches="267"/>
   <player rank="2" nick="FICA_FRIO_AE" level="24" platform="mobile" kills="4168" deaths="2652" headshots="1565" matches="312"/>
   <player rank="3" nick="Ze_Ninguem" level="22" platform="mobile" kills="2672" deaths="4610" headshots="1121" matches="321"/>
   <player rank="4" nick="L3ND4R1O" level="21" platform="pc" kills="2330" deaths="1119" headshots="1062" matches="103"/>
   <player rank="5" nick="OUSADO" level="21" platform="mobile" kills="2310" deaths="1656" headshots="1074" matches="188"/>
-  <player rank="6" nick="RUANGAMER" level="21" platform="mobile" kills="2251" deaths="2745" headshots="863" matches="193"/>
+  <player rank="6" nick="RUANGAMER" level="21" platform="mobile" kills="2251" deaths="2745" headshots="863" matches="194"/>
   <player rank="7" nick="Sapo_Rico" level="20" platform="pc" kills="2084" deaths="2341" headshots="891" matches="188"/>
   <player rank="8" nick="FP_3" level="20" platform="mobile" kills="2066" deaths="2337" headshots="922" matches="198"/>
   <player rank="9" nick="LD_NINJA" level="21" platform="mobile" kills="1911" deaths="1758" headshots="592" matches="164"/>
@@ -60,7 +60,7 @@
   <player rank="58" nick="thur_ofc" level="3" platform="pc" kills="13" deaths="63" headshots="5" matches="7"/>
   <player rank="59" nick="TheKOG" level="3" platform="pc" kills="12" deaths="6" headshots="5" matches="1"/>
   <player rank="60" nick="Kant7" level="3" platform="mobile" kills="11" deaths="41" headshots="3" matches="2"/>
-  <player rank="61" nick="BIELZiiN" level="3" platform="pc" kills="10" deaths="107" headshots="4" matches="6"/>
+  <player rank="61" nick="BIELZiiN" level="3" platform="pc" kills="10" deaths="131" headshots="4" matches="7"/>
   <player rank="62" nick="babalu" level="2" platform="pc" kills="10" deaths="16" headshots="1" matches="1"/>
   <player rank="63" nick="Lxlean" level="4" platform="mobile" kills="9" deaths="64" headshots="2" matches="13"/>
   <player rank="64" nick="HONDA" level="3" platform="mobile" kills="9" deaths="215" headshots="8" matches="6"/>
