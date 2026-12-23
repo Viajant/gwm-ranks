@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-23T04:13:38-03:00" players="183">
+<ranks updated="2026-12-23T04:38:38-03:00" players="183">
   <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5550" deaths="3300" headshots="2832" matches="290"/>
   <player rank="2" nick="FICA_FRIO_AE" level="25" platform="mobile" kills="4595" deaths="2896" headshots="1728" matches="344"/>
   <player rank="3" nick="Ze_Ninguem" level="23" platform="mobile" kills="2989" deaths="5109" headshots="1285" matches="361"/>
@@ -88,10 +88,10 @@
   <player rank="86" nick="Tejota" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="2"/>
   <player rank="87" nick="EL_TRI-PE" level="5" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="88" nick="GABERTO" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="89" nick="MADARA_UCHIHA" level="2" platform="unknown" kills="0" deaths="20" headshots="0" matches="2"/>
-  <player rank="90" nick="DON_MARTINS" level="2" platform="unknown" kills="0" deaths="3" headshots="0" matches="1"/>
-  <player rank="91" nick="last" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="92" nick="BVNNY" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="89" nick="BVNNY" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="90" nick="MADARA_UCHIHA" level="2" platform="unknown" kills="0" deaths="20" headshots="0" matches="2"/>
+  <player rank="91" nick="DON_MARTINS" level="2" platform="unknown" kills="0" deaths="3" headshots="0" matches="1"/>
+  <player rank="92" nick="last" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="93" nick="mhzxpll" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="94" nick="dede" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="95" nick="LDS_DosSantos" level="2" platform="unknown" kills="0" deaths="6" headshots="0" matches="2"/>
