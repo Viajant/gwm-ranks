@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-23T21:43:38-03:00" players="188">
+<ranks updated="2026-12-23T22:08:38-03:00" players="189">
   <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5784" deaths="3441" headshots="2956" matches="304"/>
-  <player rank="2" nick="FICA_FRIO_AE" level="25" platform="mobile" kills="4800" deaths="3006" headshots="1818" matches="362"/>
-  <player rank="3" nick="Ze_Ninguem" level="23" platform="mobile" kills="3187" deaths="5481" headshots="1370" matches="389"/>
+  <player rank="2" nick="FICA_FRIO_AE" level="25" platform="mobile" kills="4810" deaths="3009" headshots="1824" matches="363"/>
+  <player rank="3" nick="Ze_Ninguem" level="23" platform="mobile" kills="3190" deaths="5491" headshots="1371" matches="390"/>
   <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2656" deaths="1888" headshots="1240" matches="211"/>
   <player rank="5" nick="L3ND4R1O" level="22" platform="pc" kills="2638" deaths="1285" headshots="1189" matches="120"/>
   <player rank="6" nick="RUANGAMER" level="22" platform="mobile" kills="2530" deaths="3034" headshots="986" matches="220"/>
@@ -16,7 +16,7 @@
   <player rank="14" nick="ROLEX-GN2" level="17" platform="pc" kills="1485" deaths="1338" headshots="705" matches="110"/>
   <player rank="15" nick="LULA" level="18" platform="mobile" kills="1439" deaths="1784" headshots="608" matches="146"/>
   <player rank="16" nick="Y__A__K__U__Z__A" level="18" platform="mobile" kills="1281" deaths="1523" headshots="480" matches="140"/>
-  <player rank="17" nick="LaMorte" level="16" platform="pc" kills="1219" deaths="928" headshots="611" matches="75"/>
+  <player rank="17" nick="LaMorte" level="17" platform="pc" kills="1219" deaths="928" headshots="611" matches="75"/>
   <player rank="18" nick="BL4CKBL4ZE" level="18" platform="mobile" kills="1176" deaths="977" headshots="424" matches="109"/>
   <player rank="19" nick="DANGER" level="16" platform="mobile" kills="1041" deaths="1335" headshots="408" matches="100"/>
   <player rank="20" nick="Rickz" level="15" platform="mobile" kills="1029" deaths="1090" headshots="411" matches="95"/>
@@ -188,4 +188,5 @@
   <player rank="186" nick="ZUBUMAFU" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="187" nick="juninhocdp" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="188" nick="jNtM" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="189" nick="CAFE" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
