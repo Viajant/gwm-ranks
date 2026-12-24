@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-23T23:23:38-03:00" players="189">
-  <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5792" deaths="3445" headshots="2962" matches="305"/>
-  <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="4860" deaths="3033" headshots="1840" matches="368"/>
-  <player rank="3" nick="Ze_Ninguem" level="23" platform="mobile" kills="3207" deaths="5535" headshots="1383" matches="395"/>
-  <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2660" deaths="1890" headshots="1243" matches="212"/>
+<ranks updated="2026-12-23T23:48:38-03:00" players="189">
+  <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5807" deaths="3450" headshots="2970" matches="306"/>
+  <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="4863" deaths="3040" headshots="1840" matches="369"/>
+  <player rank="3" nick="Ze_Ninguem" level="23" platform="mobile" kills="3213" deaths="5545" headshots="1388" matches="396"/>
+  <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2668" deaths="1894" headshots="1246" matches="213"/>
   <player rank="5" nick="L3ND4R1O" level="22" platform="pc" kills="2638" deaths="1285" headshots="1189" matches="120"/>
-  <player rank="6" nick="RUANGAMER" level="22" platform="mobile" kills="2530" deaths="3034" headshots="986" matches="220"/>
-  <player rank="7" nick="Sapo_Rico" level="22" platform="pc" kills="2431" deaths="2709" headshots="1066" matches="223"/>
-  <player rank="8" nick="Fp_3" level="21" platform="mobile" kills="2182" deaths="2500" headshots="972" matches="216"/>
+  <player rank="6" nick="RUANGAMER" level="22" platform="mobile" kills="2535" deaths="3042" headshots="990" matches="221"/>
+  <player rank="7" nick="Sapo_Rico" level="22" platform="pc" kills="2438" deaths="2719" headshots="1069" matches="224"/>
+  <player rank="8" nick="Fp_3" level="21" platform="mobile" kills="2196" deaths="2507" headshots="977" matches="217"/>
   <player rank="9" nick="LD_NINJA" level="21" platform="mobile" kills="1911" deaths="1758" headshots="592" matches="164"/>
-  <player rank="10" nick="DoN_Souza4" level="19" platform="mobile" kills="1829" deaths="1670" headshots="919" matches="128"/>
+  <player rank="10" nick="DoN_Souza4" level="19" platform="mobile" kills="1833" deaths="1677" headshots="921" matches="129"/>
   <player rank="11" nick="AKADIZUMO" level="20" platform="mobile" kills="1763" deaths="1711" headshots="759" matches="116"/>
-  <player rank="12" nick="GN-ROLEX" level="19" platform="mobile" kills="1665" deaths="1274" headshots="853" matches="130"/>
+  <player rank="12" nick="GN-ROLEX" level="19" platform="mobile" kills="1669" deaths="1276" headshots="855" matches="131"/>
   <player rank="13" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="14" nick="ROLEX-GN2" level="17" platform="pc" kills="1485" deaths="1338" headshots="705" matches="110"/>
   <player rank="15" nick="LULA" level="18" platform="mobile" kills="1439" deaths="1784" headshots="608" matches="146"/>
@@ -21,7 +21,7 @@
   <player rank="19" nick="DANGER" level="16" platform="mobile" kills="1041" deaths="1335" headshots="408" matches="100"/>
   <player rank="20" nick="Rickz" level="15" platform="mobile" kills="1029" deaths="1090" headshots="411" matches="95"/>
   <player rank="21" nick="OV3R_LORD" level="17" platform="pc" kills="974" deaths="713" headshots="382" matches="65"/>
-  <player rank="22" nick="Kalicharan" level="17" platform="mobile" kills="906" deaths="1104" headshots="392" matches="128"/>
+  <player rank="22" nick="Kalicharan" level="17" platform="mobile" kills="910" deaths="1113" headshots="393" matches="129"/>
   <player rank="23" nick="HighOne" level="15" platform="mobile" kills="794" deaths="531" headshots="325" matches="41"/>
   <player rank="24" nick="-LourinN-" level="13" platform="pc" kills="740" deaths="398" headshots="305" matches="36"/>
   <player rank="25" nick="minilouco" level="13" platform="mobile" kills="608" deaths="1165" headshots="204" matches="108"/>
