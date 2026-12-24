@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-24T15:38:38-03:00" players="194">
-  <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5824" deaths="3463" headshots="2978" matches="307"/>
-  <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="5018" deaths="3131" headshots="1907" matches="381"/>
-  <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3288" deaths="5654" headshots="1416" matches="409"/>
+<ranks updated="2026-12-24T16:28:38-03:00" players="194">
+  <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5833" deaths="3471" headshots="2983" matches="308"/>
+  <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="5048" deaths="3150" headshots="1918" matches="383"/>
+  <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3295" deaths="5675" headshots="1423" matches="411"/>
   <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2713" deaths="1932" headshots="1266" matches="218"/>
   <player rank="5" nick="L3ND4R1O" level="22" platform="pc" kills="2638" deaths="1285" headshots="1189" matches="120"/>
   <player rank="6" nick="RUANGAMER" level="23" platform="mobile" kills="2578" deaths="3094" headshots="1010" matches="226"/>
-  <player rank="7" nick="Sapo_Rico" level="22" platform="pc" kills="2479" deaths="2770" headshots="1089" matches="229"/>
-  <player rank="8" nick="Fp_3" level="21" platform="mobile" kills="2214" deaths="2536" headshots="985" matches="221"/>
+  <player rank="7" nick="Sapo_Rico" level="22" platform="pc" kills="2494" deaths="2792" headshots="1091" matches="231"/>
+  <player rank="8" nick="Fp_3" level="21" platform="mobile" kills="2231" deaths="2554" headshots="993" matches="223"/>
   <player rank="9" nick="LD_NINJA" level="21" platform="mobile" kills="1911" deaths="1758" headshots="592" matches="164"/>
   <player rank="10" nick="DoN_Souza4" level="19" platform="mobile" kills="1867" deaths="1727" headshots="941" matches="134"/>
-  <player rank="11" nick="AKADIZUMO" level="20" platform="mobile" kills="1763" deaths="1711" headshots="759" matches="116"/>
-  <player rank="12" nick="GN-ROLEX" level="20" platform="mobile" kills="1753" deaths="1339" headshots="893" matches="138"/>
+  <player rank="11" nick="GN-ROLEX" level="20" platform="mobile" kills="1776" deaths="1352" headshots="902" matches="140"/>
+  <player rank="12" nick="AKADIZUMO" level="20" platform="mobile" kills="1763" deaths="1711" headshots="759" matches="116"/>
   <player rank="13" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
-  <player rank="14" nick="ROLEX-GN2" level="17" platform="pc" kills="1485" deaths="1338" headshots="705" matches="110"/>
-  <player rank="15" nick="LULA" level="19" platform="mobile" kills="1456" deaths="1790" headshots="613" matches="148"/>
+  <player rank="14" nick="ROLEX-GN2" level="17" platform="pc" kills="1496" deaths="1352" headshots="709" matches="112"/>
+  <player rank="15" nick="LULA" level="19" platform="mobile" kills="1479" deaths="1808" headshots="624" matches="150"/>
   <player rank="16" nick="Y__A__K__U__Z__A" level="18" platform="mobile" kills="1281" deaths="1523" headshots="480" matches="140"/>
   <player rank="17" nick="LaMorte" level="17" platform="pc" kills="1219" deaths="928" headshots="611" matches="75"/>
   <player rank="18" nick="BL4CKBL4ZE" level="18" platform="mobile" kills="1176" deaths="977" headshots="424" matches="109"/>
@@ -162,7 +162,7 @@
   <player rank="160" nick="YHXANn34f" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="161" nick="LwgNCMw" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="162" nick="HC4p57SQ" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
-  <player rank="163" nick="VASCO" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="163" nick="AKsHi" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="164" nick="LABUDA" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="165" nick="KiwiCabreaoo" level="1" platform="unknown" kills="0" deaths="2" headshots="0" matches="1"/>
   <player rank="166" nick="CARECA" level="1" platform="unknown" kills="0" deaths="1" headshots="0" matches="1"/>
