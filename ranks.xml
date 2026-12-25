@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-24T21:28:39-03:00" players="195">
-  <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5846" deaths="3475" headshots="2989" matches="309"/>
-  <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="5196" deaths="3225" headshots="1973" matches="390"/>
-  <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3368" deaths="5755" headshots="1450" matches="420"/>
-  <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2713" deaths="1932" headshots="1266" matches="218"/>
-  <player rank="5" nick="L3ND4R1O" level="22" platform="pc" kills="2638" deaths="1285" headshots="1189" matches="120"/>
+<ranks updated="2026-12-24T21:53:39-03:00" players="195">
+  <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5848" deaths="3495" headshots="2991" matches="311"/>
+  <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="5216" deaths="3234" headshots="1984" matches="391"/>
+  <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3372" deaths="5763" headshots="1452" matches="421"/>
+  <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2718" deaths="1939" headshots="1267" matches="219"/>
+  <player rank="5" nick="L3ND4R1O" level="22" platform="pc" kills="2658" deaths="1287" headshots="1196" matches="122"/>
   <player rank="6" nick="RUANGAMER" level="23" platform="mobile" kills="2578" deaths="3094" headshots="1010" matches="226"/>
   <player rank="7" nick="Sapo_Rico" level="22" platform="pc" kills="2503" deaths="2803" headshots="1095" matches="232"/>
   <player rank="8" nick="Fp_3" level="21" platform="mobile" kills="2292" deaths="2610" headshots="1018" matches="228"/>
@@ -48,8 +48,8 @@
   <player rank="46" nick="UMDOIS" level="5" platform="mobile" kills="38" deaths="128" headshots="8" matches="9"/>
   <player rank="47" nick="DOM" level="4" platform="pc" kills="29" deaths="26" headshots="11" matches="2"/>
   <player rank="48" nick="tradd" level="5" platform="mobile" kills="28" deaths="117" headshots="12" matches="11"/>
-  <player rank="49" nick="Lulinha" level="4" platform="pc" kills="26" deaths="71" headshots="9" matches="5"/>
-  <player rank="50" nick="D4V1D_10" level="5" platform="pc" kills="25" deaths="46" headshots="9" matches="8"/>
+  <player rank="49" nick="D4V1D_10" level="5" platform="pc" kills="26" deaths="52" headshots="10" matches="9"/>
+  <player rank="50" nick="Lulinha" level="4" platform="pc" kills="26" deaths="71" headshots="9" matches="5"/>
   <player rank="51" nick="Wenk" level="4" platform="pc" kills="25" deaths="35" headshots="12" matches="3"/>
   <player rank="52" nick="MDK-EsCoBaR" level="4" platform="pc" kills="24" deaths="42" headshots="11" matches="11"/>
   <player rank="53" nick="zara" level="3" platform="pc" kills="24" deaths="53" headshots="14" matches="2"/>
