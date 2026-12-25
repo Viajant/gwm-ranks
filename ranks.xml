@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-25T10:23:39-03:00" players="196">
-  <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5897" deaths="3532" headshots="3020" matches="318"/>
+<ranks updated="2026-12-25T10:48:39-03:00" players="196">
+  <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5907" deaths="3533" headshots="3028" matches="319"/>
   <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="5316" deaths="3305" headshots="2021" matches="401"/>
   <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3409" deaths="5840" headshots="1464" matches="431"/>
   <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2786" deaths="1992" headshots="1301" matches="228"/>
@@ -19,7 +19,7 @@
   <player rank="17" nick="LaMorte" level="17" platform="pc" kills="1229" deaths="941" headshots="619" matches="77"/>
   <player rank="18" nick="BL4CKBL4ZE" level="18" platform="mobile" kills="1176" deaths="977" headshots="424" matches="109"/>
   <player rank="19" nick="DANGER" level="16" platform="mobile" kills="1041" deaths="1335" headshots="408" matches="100"/>
-  <player rank="20" nick="Rickz" level="15" platform="mobile" kills="1029" deaths="1090" headshots="411" matches="95"/>
+  <player rank="20" nick="Rickz" level="15" platform="mobile" kills="1030" deaths="1100" headshots="412" matches="96"/>
   <player rank="21" nick="OV3R_LORD" level="17" platform="pc" kills="1014" deaths="739" headshots="400" matches="69"/>
   <player rank="22" nick="Kalicharan" level="17" platform="mobile" kills="943" deaths="1169" headshots="405" matches="137"/>
   <player rank="23" nick="HighOne" level="15" platform="mobile" kills="814" deaths="545" headshots="330" matches="42"/>
