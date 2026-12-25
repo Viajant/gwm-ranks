@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-25T18:43:39-03:00" players="198">
+<ranks updated="2026-12-25T19:08:39-03:00" players="198">
   <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5918" deaths="3538" headshots="3032" matches="322"/>
   <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="5326" deaths="3317" headshots="2027" matches="404"/>
-  <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3460" deaths="5882" headshots="1490" matches="437"/>
+  <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3473" deaths="5932" headshots="1500" matches="438"/>
   <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2786" deaths="1992" headshots="1301" matches="228"/>
   <player rank="5" nick="L3ND4R1O" level="23" platform="pc" kills="2704" deaths="1315" headshots="1216" matches="126"/>
   <player rank="6" nick="RUANGAMER" level="23" platform="mobile" kills="2578" deaths="3096" headshots="1010" matches="227"/>
-  <player rank="7" nick="Sapo_Rico" level="22" platform="pc" kills="2503" deaths="2803" headshots="1095" matches="232"/>
+  <player rank="7" nick="Sapo_Rico" level="22" platform="pc" kills="2553" deaths="2834" headshots="1119" matches="233"/>
   <player rank="8" nick="Fp_3" level="21" platform="mobile" kills="2292" deaths="2610" headshots="1018" matches="228"/>
   <player rank="9" nick="LD_NINJA" level="21" platform="mobile" kills="1911" deaths="1758" headshots="592" matches="164"/>
   <player rank="10" nick="DoN_Souza4" level="19" platform="mobile" kills="1867" deaths="1727" headshots="941" matches="134"/>
-  <player rank="11" nick="GN-ROLEX" level="20" platform="mobile" kills="1782" deaths="1359" headshots="903" matches="141"/>
-  <player rank="12" nick="AKADIZUMO" level="20" platform="mobile" kills="1781" deaths="1725" headshots="764" matches="117"/>
+  <player rank="11" nick="AKADIZUMO" level="21" platform="mobile" kills="1830" deaths="1756" headshots="782" matches="118"/>
+  <player rank="12" nick="GN-ROLEX" level="20" platform="mobile" kills="1782" deaths="1359" headshots="903" matches="141"/>
   <player rank="13" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="14" nick="LULA" level="19" platform="mobile" kills="1534" deaths="1856" headshots="649" matches="154"/>
   <player rank="15" nick="LENDA-BR" level="17" platform="pc" kills="1525" deaths="1379" headshots="723" matches="115"/>
