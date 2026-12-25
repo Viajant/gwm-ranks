@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-24T22:18:39-03:00" players="195">
+<ranks updated="2026-12-24T22:43:39-03:00" players="195">
   <player rank="1" nick="LENDA" level="26" platform="mobile" kills="5857" deaths="3505" headshots="2995" matches="312"/>
-  <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="5245" deaths="3263" headshots="1993" matches="393"/>
-  <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3390" deaths="5794" headshots="1454" matches="423"/>
-  <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2723" deaths="1941" headshots="1270" matches="220"/>
-  <player rank="5" nick="L3ND4R1O" level="22" platform="pc" kills="2678" deaths="1300" headshots="1202" matches="124"/>
+  <player rank="2" nick="FICA_FRIO_AE" level="26" platform="mobile" kills="5259" deaths="3281" headshots="1999" matches="395"/>
+  <player rank="3" nick="Ze_Ninguem" level="24" platform="mobile" kills="3395" deaths="5808" headshots="1457" matches="425"/>
+  <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2734" deaths="1961" headshots="1275" matches="222"/>
+  <player rank="5" nick="L3ND4R1O" level="23" platform="pc" kills="2704" deaths="1315" headshots="1216" matches="126"/>
   <player rank="6" nick="RUANGAMER" level="23" platform="mobile" kills="2578" deaths="3094" headshots="1010" matches="226"/>
   <player rank="7" nick="Sapo_Rico" level="22" platform="pc" kills="2503" deaths="2803" headshots="1095" matches="232"/>
   <player rank="8" nick="Fp_3" level="21" platform="mobile" kills="2292" deaths="2610" headshots="1018" matches="228"/>
@@ -20,7 +20,7 @@
   <player rank="18" nick="BL4CKBL4ZE" level="18" platform="mobile" kills="1176" deaths="977" headshots="424" matches="109"/>
   <player rank="19" nick="DANGER" level="16" platform="mobile" kills="1041" deaths="1335" headshots="408" matches="100"/>
   <player rank="20" nick="Rickz" level="15" platform="mobile" kills="1029" deaths="1090" headshots="411" matches="95"/>
-  <player rank="21" nick="OV3R_LORD" level="17" platform="pc" kills="991" deaths="727" headshots="387" matches="67"/>
+  <player rank="21" nick="OV3R_LORD" level="17" platform="pc" kills="1014" deaths="739" headshots="400" matches="69"/>
   <player rank="22" nick="Kalicharan" level="17" platform="mobile" kills="923" deaths="1130" headshots="397" matches="132"/>
   <player rank="23" nick="HighOne" level="15" platform="mobile" kills="814" deaths="545" headshots="330" matches="42"/>
   <player rank="24" nick="-LourinN-" level="14" platform="pc" kills="758" deaths="406" headshots="312" matches="37"/>
