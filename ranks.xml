@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-26T00:58:39-03:00" players="200">
+<ranks updated="2026-12-26T01:23:39-03:00" players="200">
   <player rank="1" nick="LENDA" level="27" platform="mobile" kills="6173" deaths="3666" headshots="3166" matches="335"/>
-  <player rank="2" nick="FICA_FRIO_AE" level="27" platform="mobile" kills="5614" deaths="3490" headshots="2160" matches="421"/>
-  <player rank="3" nick="Ze_Ninguem" level="25" platform="mobile" kills="3653" deaths="6254" headshots="1570" matches="462"/>
+  <player rank="2" nick="FICA_FRIO_AE" level="27" platform="mobile" kills="5620" deaths="3510" headshots="2163" matches="422"/>
+  <player rank="3" nick="Ze_Ninguem" level="25" platform="mobile" kills="3673" deaths="6260" headshots="1577" matches="463"/>
   <player rank="4" nick="OUSADO" level="23" platform="mobile" kills="2899" deaths="2081" headshots="1349" matches="237"/>
   <player rank="5" nick="L3ND4R1O" level="23" platform="pc" kills="2858" deaths="1387" headshots="1276" matches="136"/>
   <player rank="6" nick="Sapo_Rico" level="23" platform="pc" kills="2803" deaths="3064" headshots="1225" matches="253"/>
