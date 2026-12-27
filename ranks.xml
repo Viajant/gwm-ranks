@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-27T16:58:40-03:00" players="206">
-  <player rank="1" nick="BOB_SAPATAS" level="28" platform="mobile" kills="6525" deaths="3984" headshots="2467" matches="475"/>
+<ranks updated="2026-12-27T17:23:40-03:00" players="207">
+  <player rank="1" nick="BOB_SAPATAS" level="28" platform="mobile" kills="6545" deaths="3989" headshots="2473" matches="476"/>
   <player rank="2" nick="LENDA" level="27" platform="mobile" kills="6437" deaths="3858" headshots="3297" matches="360"/>
-  <player rank="3" nick="Ze_Ninguem" level="25" platform="mobile" kills="4004" deaths="7037" headshots="1707" matches="522"/>
+  <player rank="3" nick="Ze_Ninguem" level="25" platform="mobile" kills="4009" deaths="7057" headshots="1709" matches="523"/>
   <player rank="4" nick="Sapo_Rico" level="24" platform="pc" kills="3290" deaths="3455" headshots="1441" matches="290"/>
   <player rank="5" nick="OUSADO" level="24" platform="mobile" kills="3040" deaths="2171" headshots="1405" matches="247"/>
   <player rank="6" nick="L3ND4R1O" level="23" platform="pc" kills="2998" deaths="1469" headshots="1340" matches="144"/>
@@ -206,4 +206,5 @@
   <player rank="204" nick="TxT67" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="205" nick="naimeaydin111" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="206" nick="Neumann" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="207" nick="T-x-7_Gg7" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
