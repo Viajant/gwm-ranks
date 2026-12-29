@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-29T00:38:40-03:00" players="211">
+<ranks updated="2026-12-29T01:28:40-03:00" players="212">
   <player rank="1" nick="FuZzYbRuXo0cUlT0" level="29" platform="mobile" kills="7807" deaths="4824" headshots="2946" matches="539"/>
   <player rank="2" nick="LENDA" level="28" platform="mobile" kills="7271" deaths="4385" headshots="3731" matches="404"/>
-  <player rank="3" nick="Ze_Ninguem" level="26" platform="mobile" kills="4453" deaths="8074" headshots="1923" matches="589"/>
+  <player rank="3" nick="Lazaro_Barbosa" level="26" platform="mobile" kills="4453" deaths="8074" headshots="1923" matches="589"/>
   <player rank="4" nick="Sapo_Rico" level="25" platform="pc" kills="3599" deaths="3762" headshots="1610" matches="321"/>
   <player rank="5" nick="L3ND4R1O" level="24" platform="pc" kills="3355" deaths="1657" headshots="1509" matches="165"/>
   <player rank="6" nick="OUSADO" level="25" platform="mobile" kills="3303" deaths="2402" headshots="1510" matches="272"/>
@@ -211,4 +211,5 @@
   <player rank="209" nick="Neumann" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="210" nick="T-x-7_Gg7" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="1"/>
   <player rank="211" nick="Suspirex" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="212" nick="FUR_DETONADOR" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
