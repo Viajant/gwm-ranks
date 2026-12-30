@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-30T19:58:41-03:00" players="219">
-  <player rank="1" nick="FuZzYbRuXo0cUlT0" level="30" platform="mobile" kills="8503" deaths="5211" headshots="3236" matches="571"/>
-  <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7863" deaths="4703" headshots="4052" matches="434"/>
-  <player rank="3" nick="Ze_Pilantra" level="27" platform="mobile" kills="4931" deaths="8890" headshots="2113" matches="644"/>
-  <player rank="4" nick="OUSADO" level="26" platform="mobile" kills="3921" deaths="2783" headshots="1814" matches="309"/>
-  <player rank="5" nick="Sapo_Rico" level="25" platform="pc" kills="3882" deaths="4080" headshots="1753" matches="348"/>
+<ranks updated="2026-12-30T20:23:41-03:00" players="219">
+  <player rank="1" nick="FuZzYbRuXo0cUlT0" level="30" platform="mobile" kills="8560" deaths="5238" headshots="3266" matches="573"/>
+  <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7869" deaths="4711" headshots="4055" matches="435"/>
+  <player rank="3" nick="Ze_Pilantra" level="27" platform="mobile" kills="4947" deaths="8927" headshots="2121" matches="646"/>
+  <player rank="4" nick="OUSADO" level="26" platform="mobile" kills="3928" deaths="2784" headshots="1818" matches="310"/>
+  <player rank="5" nick="Sapo_Rico" level="25" platform="pc" kills="3917" deaths="4120" headshots="1770" matches="350"/>
   <player rank="6" nick="Fp_3" level="24" platform="mobile" kills="3471" deaths="3678" headshots="1555" matches="311"/>
   <player rank="7" nick="L3ND4R1O" level="25" platform="pc" kills="3423" deaths="1706" headshots="1542" matches="171"/>
   <player rank="8" nick="RUANGAMER" level="24" platform="mobile" kills="3151" deaths="3846" headshots="1262" matches="291"/>
-  <player rank="9" nick="DoN_Souza4" level="23" platform="mobile" kills="2967" deaths="2837" headshots="1441" matches="216"/>
-  <player rank="10" nick="LENDA-BR" level="21" platform="pc" kills="2293" deaths="2007" headshots="1044" matches="169"/>
+  <player rank="9" nick="DoN_Souza4" level="23" platform="mobile" kills="2987" deaths="2862" headshots="1455" matches="218"/>
+  <player rank="10" nick="LENDA-BR" level="21" platform="pc" kills="2295" deaths="2014" headshots="1045" matches="170"/>
   <player rank="11" nick="AKADIZUMO" level="22" platform="mobile" kills="2246" deaths="2181" headshots="934" matches="155"/>
-  <player rank="12" nick="LULA" level="21" platform="mobile" kills="2178" deaths="2595" headshots="928" matches="214"/>
+  <player rank="12" nick="LULA" level="21" platform="mobile" kills="2228" deaths="2626" headshots="951" matches="216"/>
   <player rank="13" nick="LD_NINJA" level="21" platform="mobile" kills="2053" deaths="1889" headshots="637" matches="172"/>
   <player rank="14" nick="Rickz" level="19" platform="mobile" kills="1981" deaths="1960" headshots="844" matches="175"/>
   <player rank="15" nick="GN-ROLEX" level="20" platform="mobile" kills="1914" deaths="1464" headshots="948" matches="157"/>
@@ -23,7 +23,7 @@
   <player rank="21" nick="LaMorte" level="17" platform="pc" kills="1229" deaths="941" headshots="619" matches="77"/>
   <player rank="22" nick="DANGER" level="17" platform="mobile" kills="1162" deaths="1547" headshots="465" matches="128"/>
   <player rank="23" nick="-LourinN-" level="16" platform="pc" kills="1153" deaths="630" headshots="497" matches="63"/>
-  <player rank="24" nick="HighOne" level="17" platform="mobile" kills="1014" deaths="665" headshots="403" matches="60"/>
+  <player rank="24" nick="HighOne" level="17" platform="mobile" kills="1052" deaths="686" headshots="417" matches="62"/>
   <player rank="25" nick="TEXWILLER" level="16" platform="mobile" kills="942" deaths="1734" headshots="347" matches="155"/>
   <player rank="26" nick="minilouco" level="16" platform="mobile" kills="893" deaths="1666" headshots="332" matches="154"/>
   <player rank="27" nick="Mozao_play333" level="12" platform="mobile" kills="366" deaths="646" headshots="128" matches="62"/>
@@ -45,8 +45,8 @@
   <player rank="43" nick="MaestroDaMorte" level="6" platform="mobile" kills="52" deaths="67" headshots="18" matches="8"/>
   <player rank="44" nick="elvin007" level="5" platform="mobile" kills="52" deaths="64" headshots="17" matches="6"/>
   <player rank="45" nick="MatadorBR" level="5" platform="pc" kills="50" deaths="61" headshots="15" matches="8"/>
-  <player rank="46" nick="RainhaDaMorte" level="6" platform="mobile" kills="44" deaths="112" headshots="15" matches="15"/>
-  <player rank="47" nick="PUNISHER" level="5" platform="mobile" kills="41" deaths="154" headshots="12" matches="8"/>
+  <player rank="46" nick="PUNISHER" level="6" platform="mobile" kills="46" deaths="191" headshots="12" matches="10"/>
+  <player rank="47" nick="RainhaDaMorte" level="6" platform="mobile" kills="44" deaths="112" headshots="15" matches="15"/>
   <player rank="48" nick="UMDOIS" level="5" platform="mobile" kills="38" deaths="143" headshots="8" matches="11"/>
   <player rank="49" nick="JARLISON" level="4" platform="mobile" kills="38" deaths="121" headshots="16" matches="8"/>
   <player rank="50" nick="PIMENTA" level="5" platform="mobile" kills="35" deaths="209" headshots="13" matches="28"/>
@@ -67,7 +67,7 @@
   <player rank="65" nick="elbendito" level="5" platform="mobile" kills="15" deaths="134" headshots="6" matches="10"/>
   <player rank="66" nick="MIRELLAks" level="4" platform="pc" kills="15" deaths="40" headshots="8" matches="2"/>
   <player rank="67" nick="Iskatell" level="4" platform="mobile" kills="14" deaths="46" headshots="10" matches="8"/>
-  <player rank="68" nick="gdff" level="1" platform="pc" kills="14" deaths="19" headshots="5" matches="4"/>
+  <player rank="68" nick="gdff" level="1" platform="pc" kills="14" deaths="20" headshots="5" matches="5"/>
   <player rank="69" nick="linop" level="3" platform="pc" kills="13" deaths="48" headshots="6" matches="10"/>
   <player rank="70" nick="thur_ofc" level="3" platform="pc" kills="13" deaths="63" headshots="5" matches="7"/>
   <player rank="71" nick="TheKOG" level="3" platform="pc" kills="12" deaths="6" headshots="5" matches="1"/>
