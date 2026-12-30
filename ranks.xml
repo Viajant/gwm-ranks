@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-30T10:23:41-03:00" players="216">
+<ranks updated="2026-12-30T10:48:41-03:00" players="216">
   <player rank="1" nick="FuZzYbRuXo0cUlT0" level="29" platform="mobile" kills="8285" deaths="5123" headshots="3154" matches="565"/>
-  <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7583" deaths="4540" headshots="3894" matches="424"/>
+  <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7585" deaths="4540" headshots="3896" matches="425"/>
   <player rank="3" nick="Ze_Pilantra" level="27" platform="mobile" kills="4823" deaths="8670" headshots="2082" matches="633"/>
   <player rank="4" nick="Sapo_Rico" level="25" platform="pc" kills="3855" deaths="4064" headshots="1738" matches="347"/>
   <player rank="5" nick="OUSADO" level="25" platform="mobile" kills="3790" deaths="2687" headshots="1763" matches="303"/>
@@ -85,21 +85,21 @@
   <player rank="83" nick="zzPiNGUiMzz" level="3" platform="mobile" kills="5" deaths="23" headshots="1" matches="4"/>
   <player rank="84" nick="wxmah" level="2" platform="mobile" kills="5" deaths="8" headshots="0" matches="1"/>
   <player rank="85" nick="sasiN" level="1" platform="pc" kills="5" deaths="6" headshots="5" matches="1"/>
-  <player rank="86" nick="24cmmaloka" level="1" platform="mobile" kills="4" deaths="10" headshots="1" matches="1"/>
-  <player rank="87" nick="Henrique10" level="2" platform="mobile" kills="3" deaths="17" headshots="3" matches="1"/>
-  <player rank="88" nick="GOODLIKE" level="2" platform="pc" kills="3" deaths="10" headshots="1" matches="2"/>
-  <player rank="89" nick="tekao01" level="2" platform="mobile" kills="2" deaths="27" headshots="1" matches="3"/>
-  <player rank="90" nick="Master01" level="2" platform="mobile" kills="2" deaths="9" headshots="0" matches="1"/>
-  <player rank="91" nick="Matheus" level="1" platform="mobile" kills="2" deaths="0" headshots="1" matches="1"/>
-  <player rank="92" nick="yee" level="1" platform="pc" kills="2" deaths="6" headshots="1" matches="2"/>
-  <player rank="93" nick="JOKKER" level="1" platform="mobile" kills="2" deaths="7" headshots="2" matches="1"/>
-  <player rank="94" nick="mateusteteu" level="2" platform="mobile" kills="1" deaths="8" headshots="0" matches="1"/>
-  <player rank="95" nick="bibOr4" level="2" platform="mobile" kills="1" deaths="19" headshots="0" matches="2"/>
-  <player rank="96" nick="Juarez" level="1" platform="mobile" kills="1" deaths="82" headshots="1" matches="2"/>
-  <player rank="97" nick="lucasxit0011" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="1"/>
-  <player rank="98" nick="jony" level="1" platform="mobile" kills="1" deaths="2" headshots="0" matches="2"/>
-  <player rank="99" nick="Tejota" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="2"/>
-  <player rank="100" nick="yasszzk" level="1" platform="mobile" kills="1" deaths="5" headshots="0" matches="1"/>
+  <player rank="86" nick="yasszzk" level="2" platform="mobile" kills="4" deaths="5" headshots="2" matches="2"/>
+  <player rank="87" nick="24cmmaloka" level="1" platform="mobile" kills="4" deaths="10" headshots="1" matches="1"/>
+  <player rank="88" nick="Henrique10" level="2" platform="mobile" kills="3" deaths="17" headshots="3" matches="1"/>
+  <player rank="89" nick="GOODLIKE" level="2" platform="pc" kills="3" deaths="10" headshots="1" matches="2"/>
+  <player rank="90" nick="tekao01" level="2" platform="mobile" kills="2" deaths="27" headshots="1" matches="3"/>
+  <player rank="91" nick="Master01" level="2" platform="mobile" kills="2" deaths="14" headshots="0" matches="2"/>
+  <player rank="92" nick="Matheus" level="1" platform="mobile" kills="2" deaths="0" headshots="1" matches="1"/>
+  <player rank="93" nick="yee" level="1" platform="pc" kills="2" deaths="6" headshots="1" matches="2"/>
+  <player rank="94" nick="JOKKER" level="1" platform="mobile" kills="2" deaths="7" headshots="2" matches="1"/>
+  <player rank="95" nick="mateusteteu" level="2" platform="mobile" kills="1" deaths="8" headshots="0" matches="1"/>
+  <player rank="96" nick="bibOr4" level="2" platform="mobile" kills="1" deaths="19" headshots="0" matches="2"/>
+  <player rank="97" nick="Juarez" level="1" platform="mobile" kills="1" deaths="82" headshots="1" matches="2"/>
+  <player rank="98" nick="lucasxit0011" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="1"/>
+  <player rank="99" nick="jony" level="1" platform="mobile" kills="1" deaths="2" headshots="0" matches="2"/>
+  <player rank="100" nick="Tejota" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="2"/>
   <player rank="101" nick="EL_TRI-PE" level="5" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="102" nick="GABERTO" level="2" platform="unknown" kills="0" deaths="7" headshots="0" matches="1"/>
   <player rank="103" nick="BVNNY" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
