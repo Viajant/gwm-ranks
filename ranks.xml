@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-31T16:23:41-03:00" players="224">
+<ranks updated="2026-12-31T16:48:41-03:00" players="224">
   <player rank="1" nick="FuZzYbRuXo0cUlT0" level="30" platform="mobile" kills="8758" deaths="5347" headshots="3351" matches="586"/>
   <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7937" deaths="4769" headshots="4096" matches="442"/>
-  <player rank="3" nick="ZeDaPinga" level="28" platform="mobile" kills="5053" deaths="9138" headshots="2171" matches="662"/>
+  <player rank="3" nick="ZeDaPinga" level="28" platform="mobile" kills="5062" deaths="9143" headshots="2174" matches="663"/>
   <player rank="4" nick="Sapo_Rico" level="26" platform="pc" kills="4041" deaths="4225" headshots="1849" matches="360"/>
   <player rank="5" nick="OUSADO" level="26" platform="mobile" kills="4018" deaths="2849" headshots="1860" matches="318"/>
   <player rank="6" nick="Fp_3" level="24" platform="mobile" kills="3598" deaths="3768" headshots="1606" matches="318"/>
@@ -21,7 +21,7 @@
   <player rank="19" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="20" nick="Kalicharan" level="20" platform="mobile" kills="1364" deaths="1683" headshots="605" matches="188"/>
   <player rank="21" nick="LaMorte" level="17" platform="pc" kills="1229" deaths="941" headshots="619" matches="77"/>
-  <player rank="22" nick="DANGER" level="17" platform="mobile" kills="1223" deaths="1613" headshots="489" matches="132"/>
+  <player rank="22" nick="DANGER" level="17" platform="mobile" kills="1228" deaths="1622" headshots="491" matches="133"/>
   <player rank="23" nick="-LourinN-" level="16" platform="pc" kills="1153" deaths="630" headshots="497" matches="63"/>
   <player rank="24" nick="HighOne" level="17" platform="mobile" kills="1052" deaths="686" headshots="417" matches="62"/>
   <player rank="25" nick="TEXWILLER" level="16" platform="mobile" kills="942" deaths="1734" headshots="347" matches="155"/>
