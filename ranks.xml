@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-31T12:38:41-03:00" players="223">
-  <player rank="1" nick="FuZzYbRuXo0cUlT0" level="30" platform="mobile" kills="8738" deaths="5338" headshots="3339" matches="585"/>
+<ranks updated="2026-12-31T13:28:41-03:00" players="223">
+  <player rank="1" nick="FuZzYbRuXo0cUlT0" level="30" platform="mobile" kills="8758" deaths="5347" headshots="3351" matches="586"/>
   <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7937" deaths="4769" headshots="4096" matches="442"/>
-  <player rank="3" nick="-Matheus" level="28" platform="mobile" kills="5044" deaths="9118" headshots="2167" matches="661"/>
+  <player rank="3" nick="-Matheus" level="28" platform="mobile" kills="5053" deaths="9138" headshots="2171" matches="662"/>
   <player rank="4" nick="Sapo_Rico" level="26" platform="pc" kills="4041" deaths="4225" headshots="1849" matches="360"/>
   <player rank="5" nick="OUSADO" level="26" platform="mobile" kills="4018" deaths="2849" headshots="1860" matches="318"/>
   <player rank="6" nick="Fp_3" level="24" platform="mobile" kills="3598" deaths="3768" headshots="1606" matches="318"/>
@@ -104,7 +104,7 @@
   <player rank="102" nick="lucasxit0011" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="1"/>
   <player rank="103" nick="jony" level="1" platform="mobile" kills="1" deaths="2" headshots="0" matches="2"/>
   <player rank="104" nick="Tejota" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="2"/>
-  <player rank="105" nick="BA_BA_47" level="1" platform="mobile" kills="1" deaths="7" headshots="0" matches="1"/>
+  <player rank="105" nick="BA_BA_47" level="1" platform="mobile" kills="1" deaths="7" headshots="0" matches="2"/>
   <player rank="106" nick="EL_TRI-PE" level="5" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="107" nick="GABERTO" level="2" platform="unknown" kills="0" deaths="7" headshots="0" matches="1"/>
   <player rank="108" nick="BVNNY" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
