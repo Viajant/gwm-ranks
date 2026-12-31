@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2026-12-31T14:43:41-03:00" players="223">
+<ranks updated="2026-12-31T15:08:41-03:00" players="224">
   <player rank="1" nick="FuZzYbRuXo0cUlT0" level="30" platform="mobile" kills="8758" deaths="5347" headshots="3351" matches="586"/>
   <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7937" deaths="4769" headshots="4096" matches="442"/>
   <player rank="3" nick="-Matheus" level="28" platform="mobile" kills="5053" deaths="9138" headshots="2171" matches="662"/>
@@ -19,7 +19,7 @@
   <player rank="17" nick="BL4CKBL4ZE" level="20" platform="mobile" kills="1588" deaths="1286" headshots="574" matches="146"/>
   <player rank="18" nick="Y__A__K__U__Z__A" level="20" platform="mobile" kills="1548" deaths="1823" headshots="588" matches="171"/>
   <player rank="19" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
-  <player rank="20" nick="Kalicharan" level="20" platform="mobile" kills="1345" deaths="1674" headshots="596" matches="186"/>
+  <player rank="20" nick="Kalicharan" level="20" platform="mobile" kills="1364" deaths="1683" headshots="605" matches="188"/>
   <player rank="21" nick="LaMorte" level="17" platform="pc" kills="1229" deaths="941" headshots="619" matches="77"/>
   <player rank="22" nick="DANGER" level="17" platform="mobile" kills="1223" deaths="1613" headshots="489" matches="132"/>
   <player rank="23" nick="-LourinN-" level="16" platform="pc" kills="1153" deaths="630" headshots="497" matches="63"/>
@@ -36,7 +36,7 @@
   <player rank="34" nick="ViniciusBR" level="7" platform="pc" kills="133" deaths="93" headshots="62" matches="4"/>
   <player rank="35" nick="Margarett" level="7" platform="mobile" kills="92" deaths="148" headshots="36" matches="16"/>
   <player rank="36" nick="PeterX" level="6" platform="pc" kills="89" deaths="78" headshots="34" matches="13"/>
-  <player rank="37" nick="tradd" level="8" platform="mobile" kills="74" deaths="329" headshots="32" matches="25"/>
+  <player rank="37" nick="tradd" level="8" platform="mobile" kills="83" deaths="348" headshots="36" matches="27"/>
   <player rank="38" nick="Revan" level="5" platform="mobile" kills="73" deaths="51" headshots="28" matches="3"/>
   <player rank="39" nick="RatasDeMal" level="5" platform="pc" kills="63" deaths="144" headshots="17" matches="7"/>
   <player rank="40" nick="viuva" level="7" platform="mobile" kills="60" deaths="116" headshots="29" matches="14"/>
@@ -223,4 +223,5 @@
   <player rank="221" nick="duart" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="222" nick="name" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="223" nick="Black" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="224" nick="veioL0c0" level="1" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
 </ranks>
