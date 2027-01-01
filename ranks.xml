@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ranks updated="2027-01-01T18:38:41-03:00" players="227">
-  <player rank="1" nick="FuZzYbRuXo0cUlT0" level="30" platform="mobile" kills="8808" deaths="5362" headshots="3374" matches="588"/>
-  <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7937" deaths="4769" headshots="4096" matches="442"/>
-  <player rank="3" nick="Matheus_" level="28" platform="mobile" kills="5081" deaths="9186" headshots="2181" matches="665"/>
+<ranks updated="2027-01-01T19:28:41-03:00" players="227">
+  <player rank="1" nick="FuZzYbRuXo0cUlT0" level="30" platform="mobile" kills="8903" deaths="5404" headshots="3415" matches="592"/>
+  <player rank="2" nick="LENDA" level="29" platform="mobile" kills="7942" deaths="4769" headshots="4099" matches="443"/>
+  <player rank="3" nick="Matheus_" level="28" platform="mobile" kills="5126" deaths="9250" headshots="2203" matches="669"/>
   <player rank="4" nick="Sapo_Rico" level="26" platform="pc" kills="4041" deaths="4225" headshots="1849" matches="360"/>
   <player rank="5" nick="OUSADO" level="26" platform="mobile" kills="4018" deaths="2849" headshots="1860" matches="318"/>
   <player rank="6" nick="Fp_3" level="24" platform="mobile" kills="3598" deaths="3768" headshots="1606" matches="318"/>
@@ -20,8 +20,8 @@
   <player rank="18" nick="Y__A__K__U__Z__A" level="20" platform="mobile" kills="1548" deaths="1823" headshots="588" matches="171"/>
   <player rank="19" nick="MILK" level="17" platform="mobile" kills="1541" deaths="1098" headshots="425" matches="101"/>
   <player rank="20" nick="Kalicharan" level="20" platform="mobile" kills="1364" deaths="1683" headshots="605" matches="188"/>
-  <player rank="21" nick="LaMorte" level="17" platform="pc" kills="1229" deaths="941" headshots="619" matches="77"/>
-  <player rank="22" nick="DANGER" level="17" platform="mobile" kills="1228" deaths="1622" headshots="491" matches="133"/>
+  <player rank="21" nick="DANGER" level="17" platform="mobile" kills="1248" deaths="1681" headshots="500" matches="137"/>
+  <player rank="22" nick="LaMorte" level="17" platform="pc" kills="1229" deaths="941" headshots="619" matches="77"/>
   <player rank="23" nick="-LourinN-" level="16" platform="pc" kills="1153" deaths="630" headshots="497" matches="63"/>
   <player rank="24" nick="HighOne" level="17" platform="mobile" kills="1052" deaths="686" headshots="417" matches="62"/>
   <player rank="25" nick="TEXWILLER" level="16" platform="mobile" kills="942" deaths="1734" headshots="347" matches="155"/>
@@ -105,7 +105,7 @@
   <player rank="103" nick="jony" level="1" platform="mobile" kills="1" deaths="2" headshots="0" matches="2"/>
   <player rank="104" nick="Tejota" level="1" platform="mobile" kills="1" deaths="3" headshots="0" matches="2"/>
   <player rank="105" nick="BA_BA_47" level="1" platform="mobile" kills="1" deaths="7" headshots="0" matches="2"/>
-  <player rank="106" nick="EL_TRI-PE" level="5" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
+  <player rank="106" nick="EL_TRI-PE" level="6" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="107" nick="GABERTO" level="2" platform="unknown" kills="0" deaths="7" headshots="0" matches="1"/>
   <player rank="108" nick="BVNNY" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
   <player rank="109" nick="khalixuu202" level="2" platform="unknown" kills="0" deaths="0" headshots="0" matches="0"/>
